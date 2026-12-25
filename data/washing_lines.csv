@@ -1,0 +1,13 @@
+line,capacity_kg_h,installed_power_kw,floor_area_m2,staff,water_m3_h,compressed_air_min_mpa,compressed_air_max_mpa,steam_kg_h,steam_pressure_min_mpa,steam_pressure_max_mpa
+PP woven bag and raffia washing line,300,150,350,4,3,0.6,0.8,,,
+PP woven bag and raffia washing line,500,230,460,6,4,0.6,0.8,,,
+PP woven bag and raffia washing line,1000,430,500,6,5,0.6,0.8,,,
+Rigid PP/HDPE/PVC washing line,500,162,500,4,3,,,,0.6,0.8
+Rigid PP/HDPE/PVC washing line,1000,250,800,4,4,,,,0.6,0.8
+Rigid PP/HDPE/PVC washing line,2000,368,1000,4,5,,,,0.6,0.8
+HDPE bottle washing line,500,220,400,8,1,0.6,0.8,350,,
+HDPE bottle washing line,1000,500,750,10,3,0.6,0.8,500,,
+HDPE bottle washing line,2000,700,1000,12,5,0.6,0.8,800,,
+HDPE bottle washing line,3000,900,1500,12,6,0.6,0.8,1000,,
+HDPE bottle washing line,4500,1000,2200,16,8,0.6,0.8,1300,,
+HDPE bottle washing line,6000,1200,2500,16,10,0.6,0.8,1800,,

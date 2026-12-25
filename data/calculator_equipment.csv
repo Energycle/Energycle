@@ -1,0 +1,31 @@
+material,product,max_throughput_kg_h,equipment,budget_low_usd,budget_high_usd,budget_open_ended,above_max
+pet,flakes,300,Small washing line,60000,150000,no,custom_quote
+pet,flakes,700,Medium washing line,150000,200000,no,custom_quote
+pet,flakes,1200,Large washing line,200000,300000,no,custom_quote
+pet,pellets,300,Small washing and pelletizing line,150000,270000,no,custom_quote
+pet,pellets,700,Medium washing and pelletizing line,230000,320000,no,custom_quote
+pet,pellets,1200,Large washing and pelletizing line,280000,420000,no,custom_quote
+hdpe,flakes,300,Small washing line,40000,90000,no,custom_quote
+hdpe,flakes,700,Medium washing line,90000,180000,no,custom_quote
+hdpe,flakes,1200,Large washing line,180000,250000,no,custom_quote
+hdpe,pellets,300,Small washing and pelletizing line,150000,200000,no,custom_quote
+hdpe,pellets,700,Medium washing and pelletizing line,200000,300000,no,custom_quote
+hdpe,pellets,1200,Large washing and pelletizing line,300000,500000,no,custom_quote
+hdpe,regrind,300,Small shredder and granulator,15000,40000,no,custom_quote
+hdpe,regrind,700,Medium shredder and granulator,30000,60000,no,custom_quote
+hdpe,regrind,1200,Large shredder and granulator,50000,100000,no,custom_quote
+film,flakes,300,Small washing line,50000,120000,no,custom_quote
+film,flakes,700,Medium washing line,120000,250000,no,custom_quote
+film,flakes,1200,Large washing line,250000,350000,no,custom_quote
+film,pellets,300,Small washing and pelletizing line,150000,250000,no,custom_quote
+film,pellets,700,Medium washing and pelletizing line,200000,400000,no,custom_quote
+film,pellets,1200,Large washing and pelletizing line,350000,500000,no,custom_quote
+eps,blocks,50,ERM-FC-150,6000,18000,no,add_units
+eps,blocks,100,ERM-FC-250,6000,18000,no,add_units
+eps,blocks,200,ERM-FC-380,6000,18000,no,add_units
+eps,ingots,50,GL-HM100,8000,22000,no,add_units
+eps,ingots,120,GL-HM200,8000,22000,no,add_units
+eps,ingots,200,GL-HM400,8000,22000,no,add_units
+eps,pellets,150,EPS-150,25000,60000,yes,custom_quote
+eps,pellets,220,EPS-200,25000,60000,yes,custom_quote
+eps,pellets,300,EPS-300,25000,60000,yes,custom_quote

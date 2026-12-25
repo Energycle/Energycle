@@ -1,0 +1,11 @@
+material,product,throughput_kg_h,shifts,hours_per_shift,days_per_month,uptime_pct,impurity_pct,impurity_min_pct,impurity_max_pct,process_loss_pct,process_loss_min_pct,process_loss_max_pct,energy_kwh_t,energy_min_kwh_t,energy_max_kwh_t,other_cost_usd_t,other_cost_min_usd_t,other_cost_max_usd_t,workers_per_shift,electricity_usd_kwh,wage_usd_month,feed_price_usd_t,product_price_usd_t
+pet,flakes,500,2,8,22,85,20,12,30,3,2,5,250,180,350,20,10,30,5,0.1,500,350,750
+pet,pellets,500,2,8,22,85,20,12,30,4.5,3,7,520,400,650,30,20,40,7,0.1,500,350,950
+hdpe,flakes,500,2,8,22,85,12,8,20,2,1,4,180,120,250,15,8,25,4,0.1,500,250,600
+hdpe,pellets,500,2,8,22,85,12,8,20,3.5,2,6,430,350,550,25,15,35,6,0.1,500,250,950
+hdpe,regrind,500,2,8,22,85,2,0,5,1,0.5,2,60,30,80,6,3,10,2,0.1,500,400,650
+film,flakes,500,2,8,22,85,25,15,40,4,3,6,280,200,400,20,12,30,5,0.1,500,80,400
+film,pellets,500,2,8,22,85,25,15,40,5.5,4,8,520,420,650,30,20,40,7,0.1,500,80,750
+eps,blocks,100,1,8,22,85,5,2,10,1,0.5,2,60,40,90,5,2,8,1,0.1,500,0,300
+eps,ingots,100,1,8,22,85,5,2,10,3,2,5,200,150,300,8,4,12,1,0.1,500,0,400
+eps,pellets,100,1,8,22,85,5,2,10,4,3,6,230,180,300,10,5,15,2,0.1,500,0,700

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this data or tool, please cite it as below."
+title: "Plastic recycling machine specifications"
+type: dataset
+authors:
+  - name: "Energycle"
+    website: "https://www.energycle.com/"
+date-released: "2026-12-25"
+license: MIT
+repository-code: "https://github.com/Energycle/Energycle"
+abstract: "Specifications for 186 plastic recycling machine models and utility figures for three washing lines, with command-line tools to search them and to estimate output, monthly profit and payback."
+keywords:
+  - plastic recycling
+  - recycling machinery
+  - open data
+  - payback calculator

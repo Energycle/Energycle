@@ -1,0 +1,1079 @@
+category,product,model,parameter,value
+Auxiliary,Air-cooled chiller,EC-AC03,Nominal Cooling Capacity [kW (kcal/h)],"8.5 (7,310)"
+Auxiliary,Air-cooled chiller,EC-AC05,Nominal Cooling Capacity [kW (kcal/h)],"14.2 (12,210)"
+Auxiliary,Air-cooled chiller,EC-AC10,Nominal Cooling Capacity [kW (kcal/h)],"28.5 (24,510)"
+Auxiliary,Air-cooled chiller,EC-AC15,Nominal Cooling Capacity [kW (kcal/h)],"45.0 (38,700)"
+Auxiliary,Air-cooled chiller,EC-AC20,Nominal Cooling Capacity [kW (kcal/h)],"57.6 (49,530)"
+Auxiliary,Air-cooled chiller,EC-AC30,Nominal Cooling Capacity [kW (kcal/h)],"85.0 (73,100)"
+Auxiliary,Air-cooled chiller,EC-AC40,Nominal Cooling Capacity [kW (kcal/h)],"109.6 (94,250)"
+Auxiliary,Air-cooled chiller,EC-AC50,Nominal Cooling Capacity [kW (kcal/h)],"180.0 (154,800)"
+Auxiliary,Air-cooled chiller,EC-AC03,Compressor Power [HP (kW)],3 HP (2.2)
+Auxiliary,Air-cooled chiller,EC-AC05,Compressor Power [HP (kW)],5 HP (3.75)
+Auxiliary,Air-cooled chiller,EC-AC10,Compressor Power [HP (kW)],10 HP (7.5)
+Auxiliary,Air-cooled chiller,EC-AC15,Compressor Power [HP (kW)],15 HP (11.2)
+Auxiliary,Air-cooled chiller,EC-AC20,Compressor Power [HP (kW)],20 HP (15.0)
+Auxiliary,Air-cooled chiller,EC-AC30,Compressor Power [HP (kW)],30 HP (22.5)
+Auxiliary,Air-cooled chiller,EC-AC40,Compressor Power [HP (kW)],40 HP (30.0)
+Auxiliary,Air-cooled chiller,EC-AC50,Compressor Power [HP (kW)],60 HP (45.0)
+Auxiliary,Air-cooled chiller,EC-AC03,Compressor Type & Qty,Hermetic Scroll (1 Circuit)
+Auxiliary,Air-cooled chiller,EC-AC05,Compressor Type & Qty,Hermetic Scroll (1 Circuit)
+Auxiliary,Air-cooled chiller,EC-AC10,Compressor Type & Qty,Hermetic Scroll (1 Circuit)
+Auxiliary,Air-cooled chiller,EC-AC15,Compressor Type & Qty,Hermetic Scroll (1 Circuit)
+Auxiliary,Air-cooled chiller,EC-AC20,Compressor Type & Qty,Dual/Quad Hermetic Scroll (Independent Circuits)
+Auxiliary,Air-cooled chiller,EC-AC30,Compressor Type & Qty,Dual/Quad Hermetic Scroll (Independent Circuits)
+Auxiliary,Air-cooled chiller,EC-AC40,Compressor Type & Qty,Dual/Quad Hermetic Scroll (Independent Circuits)
+Auxiliary,Air-cooled chiller,EC-AC50,Compressor Type & Qty,Dual/Quad Hermetic Scroll (Independent Circuits)
+Auxiliary,Air-cooled chiller,EC-AC03,Total Input Power [kW],3.4
+Auxiliary,Air-cooled chiller,EC-AC05,Total Input Power [kW],5.1
+Auxiliary,Air-cooled chiller,EC-AC10,Total Input Power [kW],9.85
+Auxiliary,Air-cooled chiller,EC-AC15,Total Input Power [kW],15.4
+Auxiliary,Air-cooled chiller,EC-AC20,Total Input Power [kW],20.4
+Auxiliary,Air-cooled chiller,EC-AC30,Total Input Power [kW],30.6
+Auxiliary,Air-cooled chiller,EC-AC40,Total Input Power [kW],40.4
+Auxiliary,Air-cooled chiller,EC-AC50,Total Input Power [kW],59.2
+Auxiliary,Air-cooled chiller,EC-AC03,Refrigerant Type,Eco-friendly R410A / R407C (R22 optional upon request)
+Auxiliary,Air-cooled chiller,EC-AC05,Refrigerant Type,Eco-friendly R410A / R407C (R22 optional upon request)
+Auxiliary,Air-cooled chiller,EC-AC10,Refrigerant Type,Eco-friendly R410A / R407C (R22 optional upon request)
+Auxiliary,Air-cooled chiller,EC-AC15,Refrigerant Type,Eco-friendly R410A / R407C (R22 optional upon request)
+Auxiliary,Air-cooled chiller,EC-AC20,Refrigerant Type,Eco-friendly R410A / R407C (R22 optional upon request)
+Auxiliary,Air-cooled chiller,EC-AC30,Refrigerant Type,Eco-friendly R410A / R407C (R22 optional upon request)
+Auxiliary,Air-cooled chiller,EC-AC40,Refrigerant Type,Eco-friendly R410A / R407C (R22 optional upon request)
+Auxiliary,Air-cooled chiller,EC-AC50,Refrigerant Type,Eco-friendly R410A / R407C (R22 optional upon request)
+Auxiliary,Air-cooled chiller,EC-AC03,Condenser Airflow [m³/h],"3,000"
+Auxiliary,Air-cooled chiller,EC-AC05,Condenser Airflow [m³/h],"5,000"
+Auxiliary,Air-cooled chiller,EC-AC10,Condenser Airflow [m³/h],"10,000"
+Auxiliary,Air-cooled chiller,EC-AC15,Condenser Airflow [m³/h],"15,000"
+Auxiliary,Air-cooled chiller,EC-AC20,Condenser Airflow [m³/h],"20,000"
+Auxiliary,Air-cooled chiller,EC-AC30,Condenser Airflow [m³/h],"30,000"
+Auxiliary,Air-cooled chiller,EC-AC40,Condenser Airflow [m³/h],"40,000"
+Auxiliary,Air-cooled chiller,EC-AC50,Condenser Airflow [m³/h],"60,000"
+Auxiliary,Air-cooled chiller,EC-AC03,Chilled Water Flow [m³/h],1.5
+Auxiliary,Air-cooled chiller,EC-AC05,Chilled Water Flow [m³/h],2.5
+Auxiliary,Air-cooled chiller,EC-AC10,Chilled Water Flow [m³/h],4.9
+Auxiliary,Air-cooled chiller,EC-AC15,Chilled Water Flow [m³/h],7.8
+Auxiliary,Air-cooled chiller,EC-AC20,Chilled Water Flow [m³/h],9.9
+Auxiliary,Air-cooled chiller,EC-AC30,Chilled Water Flow [m³/h],14.6
+Auxiliary,Air-cooled chiller,EC-AC40,Chilled Water Flow [m³/h],18.8
+Auxiliary,Air-cooled chiller,EC-AC50,Chilled Water Flow [m³/h],31.0
+Auxiliary,Air-cooled chiller,EC-AC03,Water Tank Capacity [L],40
+Auxiliary,Air-cooled chiller,EC-AC05,Water Tank Capacity [L],60
+Auxiliary,Air-cooled chiller,EC-AC10,Water Tank Capacity [L],100
+Auxiliary,Air-cooled chiller,EC-AC15,Water Tank Capacity [L],150
+Auxiliary,Air-cooled chiller,EC-AC20,Water Tank Capacity [L],200
+Auxiliary,Air-cooled chiller,EC-AC30,Water Tank Capacity [L],300
+Auxiliary,Air-cooled chiller,EC-AC40,Water Tank Capacity [L],380
+Auxiliary,Air-cooled chiller,EC-AC50,Water Tank Capacity [L],450
+Auxiliary,Air-cooled chiller,EC-AC03,Water Pipe Connection [Inch],"1"""
+Auxiliary,Air-cooled chiller,EC-AC05,Water Pipe Connection [Inch],"1"""
+Auxiliary,Air-cooled chiller,EC-AC10,Water Pipe Connection [Inch],"1-1/2"""
+Auxiliary,Air-cooled chiller,EC-AC15,Water Pipe Connection [Inch],"2"""
+Auxiliary,Air-cooled chiller,EC-AC20,Water Pipe Connection [Inch],"2"""
+Auxiliary,Air-cooled chiller,EC-AC30,Water Pipe Connection [Inch],"2-1/2"""
+Auxiliary,Air-cooled chiller,EC-AC40,Water Pipe Connection [Inch],"2-1/2"""
+Auxiliary,Air-cooled chiller,EC-AC50,Water Pipe Connection [Inch],"3"""
+Auxiliary,Air-cooled chiller,EC-AC03,Operating Weight [kg],150
+Auxiliary,Air-cooled chiller,EC-AC05,Operating Weight [kg],170
+Auxiliary,Air-cooled chiller,EC-AC10,Operating Weight [kg],370
+Auxiliary,Air-cooled chiller,EC-AC15,Operating Weight [kg],520
+Auxiliary,Air-cooled chiller,EC-AC20,Operating Weight [kg],790
+Auxiliary,Air-cooled chiller,EC-AC30,Operating Weight [kg],880
+Auxiliary,Air-cooled chiller,EC-AC40,Operating Weight [kg],"1,100"
+Auxiliary,Air-cooled chiller,EC-AC50,Operating Weight [kg],"1,420"
+Auxiliary,Automatic knife grinder,ERM-1600,Best For,"Shredder blades, large industrial knives"
+Auxiliary,Automatic knife grinder,ERM-Compact,Best For,"Crusher, granulator & pelletizer blades"
+Auxiliary,Automatic knife grinder,ERM-1600,Max Grinding Length,"1,600 mm"
+Auxiliary,Automatic knife grinder,ERM-Compact,Max Grinding Length,"≤ 1,000 mm"
+Auxiliary,Automatic knife grinder,ERM-1600,Worktable / Chuck,Electromagnetic chuck
+Auxiliary,Automatic knife grinder,ERM-Compact,Worktable / Chuck,Magnetic worktable
+Auxiliary,Automatic knife grinder,ERM-1600,Angle Adjustment,0–90°
+Auxiliary,Automatic knife grinder,ERM-Compact,Angle Adjustment,0–90° with locking handwheel
+Auxiliary,Automatic knife grinder,ERM-Compact,Auto Feed Depth,"Belt drive, auto/manual"
+Auxiliary,Automatic knife grinder,ERM-1600,Grinding Precision,≤ 0.03 mm
+Auxiliary,Automatic knife grinder,ERM-1600,Grinding Straightness,≤ 0.01 mm/m
+Auxiliary,Automatic knife grinder,ERM-1600,Main Motor Power,6.5 kW
+Auxiliary,Automatic knife grinder,ERM-Compact,Main Motor Power,3 kW (pure copper)
+Auxiliary,Automatic knife grinder,ERM-Compact,Weight,~550 kg
+Balers,Fully automatic horizontal baler,RTM-600W11075-30,Main Cylinder Force,60 tons
+Balers,Fully automatic horizontal baler,RTM-800W11075-50,Main Cylinder Force,80 tons
+Balers,Fully automatic horizontal baler,RTM-600W11075-30,Main Motor Power,22 kW
+Balers,Fully automatic horizontal baler,RTM-800W11075-50,Main Motor Power,37.5 kW
+Balers,Fully automatic horizontal baler,RTM-600W11075-30,Cycle Time,24 sec
+Balers,Fully automatic horizontal baler,RTM-800W11075-50,Cycle Time,16 sec
+Balers,Fully automatic horizontal baler,RTM-600W11075-30,Feed Opening,1600 x 1050 mm
+Balers,Fully automatic horizontal baler,RTM-800W11075-50,Feed Opening,1600 x 1050 mm
+Balers,Fully automatic horizontal baler,RTM-600W11075-30,Bale Size,1100 x 750 mm
+Balers,Fully automatic horizontal baler,RTM-800W11075-50,Bale Size,1100 x 750 mm
+Balers,Fully automatic horizontal baler,RTM-600W11075-30,Bale Length,Adjustable
+Balers,Fully automatic horizontal baler,RTM-800W11075-50,Bale Length,Adjustable
+Balers,Fully automatic horizontal baler,RTM-600W11075-30,Bale Density for OCC,400 – 500 kg/m3
+Balers,Fully automatic horizontal baler,RTM-800W11075-50,Bale Density for OCC,420 – 500 kg/m3
+Balers,Fully automatic horizontal baler,RTM-600W11075-30,Throughput for OCC,3 – 7 tons/hr
+Balers,Fully automatic horizontal baler,RTM-800W11075-50,Throughput for OCC,4 – 8 tons/hr
+Balers,Fully automatic horizontal baler,RTM-600W11075-30,Tying Wires,4 lines
+Balers,Fully automatic horizontal baler,RTM-800W11075-50,Tying Wires,4 lines
+Balers,Fully automatic horizontal baler,RTM-600W11075-30,Wire Diameter,2.7 – 3.0 mm
+Balers,Fully automatic horizontal baler,RTM-800W11075-50,Wire Diameter,2.7 – 3.0 mm
+Balers,Fully automatic horizontal baler,RTM-600W11075-30,Machine Weight,Approx. 13 tons
+Balers,Fully automatic horizontal baler,RTM-800W11075-50,Machine Weight,Approx. 14 tons
+Balers,Fully automatic horizontal baler,RTM-600W11075-30,Feeding Method,Conveyor belt
+Balers,Fully automatic horizontal baler,RTM-800W11075-50,Feeding Method,Conveyor belt
+Balers,Semi-automatic horizontal baler,RTM300WB7070,Pressure,30 tons
+Balers,Semi-automatic horizontal baler,RTM400WB7280,Pressure,40 tons
+Balers,Semi-automatic horizontal baler,RTM600WB10080,Pressure,60 tons
+Balers,Semi-automatic horizontal baler,RTM1000WB11085,Pressure,100 tons
+Balers,Semi-automatic horizontal baler,RTM1000WB110110,Pressure,100 tons
+Balers,Semi-automatic horizontal baler,RTM300WB7070,Main Motor Power,11 kW
+Balers,Semi-automatic horizontal baler,RTM400WB7280,Main Motor Power,11 kW
+Balers,Semi-automatic horizontal baler,RTM600WB10080,Main Motor Power,15 kW
+Balers,Semi-automatic horizontal baler,RTM1000WB11085,Main Motor Power,30 kW
+Balers,Semi-automatic horizontal baler,RTM1000WB110110,Main Motor Power,30 kW
+Balers,Semi-automatic horizontal baler,RTM400WB7280,Cycle Time,19 s
+Balers,Semi-automatic horizontal baler,RTM600WB10080,Cycle Time,23 s
+Balers,Semi-automatic horizontal baler,RTM1000WB11085,Cycle Time,36 s
+Balers,Semi-automatic horizontal baler,RTM1000WB110110,Cycle Time,42 s
+Balers,Semi-automatic horizontal baler,RTM400WB7280,Oil Reservoir,240 L
+Balers,Semi-automatic horizontal baler,RTM600WB10080,Oil Reservoir,380 L
+Balers,Semi-automatic horizontal baler,RTM1000WB11085,Oil Reservoir,1460 L
+Balers,Semi-automatic horizontal baler,RTM1000WB110110,Oil Reservoir,1600 L
+Balers,Semi-automatic horizontal baler,RTM300WB7070,Number of Belting,3 lines
+Balers,Semi-automatic horizontal baler,RTM400WB7280,Number of Belting,4 lines
+Balers,Semi-automatic horizontal baler,RTM600WB10080,Number of Belting,4 lines
+Balers,Semi-automatic horizontal baler,RTM1000WB11085,Number of Belting,4 lines
+Balers,Semi-automatic horizontal baler,RTM1000WB110110,Number of Belting,5 lines
+Balers,Semi-automatic horizontal baler,RTM300WB7070,Feed Opening,700 x 690 mm
+Balers,Semi-automatic horizontal baler,RTM400WB7280,Feed Opening,1000 x 700 mm
+Balers,Semi-automatic horizontal baler,RTM600WB10080,Feed Opening,1200 x 980 mm
+Balers,Semi-automatic horizontal baler,RTM1000WB11085,Feed Opening,1400 x 1050 mm
+Balers,Semi-automatic horizontal baler,RTM1000WB110110,Feed Opening,1800 x 1050 mm
+Balers,Semi-automatic horizontal baler,RTM400WB7280,Chamber Size,2200 x 700 x 780 mm
+Balers,Semi-automatic horizontal baler,RTM600WB10080,Chamber Size,2400 x 980 x 780 mm
+Balers,Semi-automatic horizontal baler,RTM1000WB11085,Chamber Size,3000 x 1050 x 830 mm
+Balers,Semi-automatic horizontal baler,RTM1000WB110110,Chamber Size,3700 x 1050 x 1050 mm
+Balers,Semi-automatic horizontal baler,RTM300WB7070,Bale Size,900 x 700 x 700 mm
+Balers,Semi-automatic horizontal baler,RTM400WB7280,Bale Size,1000 x 720 x 800 mm
+Balers,Semi-automatic horizontal baler,RTM600WB10080,Bale Size,1000 x 1000 x 800 mm
+Balers,Semi-automatic horizontal baler,RTM1000WB11085,Bale Size,1300 x 1100 x 850 mm
+Balers,Semi-automatic horizontal baler,RTM1000WB110110,Bale Size,1600 x 1100 x 1100 mm
+Balers,Semi-automatic horizontal baler,RTM300WB7070,Bale Density for OCC,400 – 500 kg/m3
+Balers,Semi-automatic horizontal baler,RTM400WB7280,Bale Density for OCC,400 – 500 kg/m3
+Balers,Semi-automatic horizontal baler,RTM300WB7070,Throughput,0.5 – 1 ton/h
+Balers,Semi-automatic horizontal baler,RTM400WB7280,Throughput,0.5 – 1 ton/h
+Balers,Semi-automatic horizontal baler,RTM600WB10080,Throughput,1 – 2 tons/h
+Balers,Semi-automatic horizontal baler,RTM1000WB11085,Throughput,1.5 – 3 tons/h
+Balers,Semi-automatic horizontal baler,RTM1000WB110110,Throughput,2 – 6 tons/h
+Balers,Semi-automatic horizontal baler,RTM300WB7070,Machine Weight,4 tons
+Balers,Semi-automatic horizontal baler,RTM400WB7280,Machine Weight,4 tons
+Balers,Semi-automatic horizontal baler,RTM600WB10080,Machine Weight,5.2 tons
+Balers,Semi-automatic horizontal baler,RTM1000WB11085,Machine Weight,12 tons
+Balers,Semi-automatic horizontal baler,RTM1000WB110110,Machine Weight,18 tons
+Balers,Semi-automatic horizontal baler,RTM300WB7070,Overall Dimension,4200 x 1100 x 1900 mm
+Balers,Semi-automatic horizontal baler,RTM400WB7280,Overall Dimension,5500 x 1100 x 2000 mm
+Balers,Semi-automatic horizontal baler,RTM600WB10080,Overall Dimension,6100 x 1400 x 2000 mm
+Balers,Semi-automatic horizontal baler,RTM1000WB11085,Overall Dimension,7450 x 1600 x 2300 mm
+Balers,Semi-automatic horizontal baler,RTM1000WB110110,Overall Dimension,8200 x 1600 x 3500 mm
+Balers,Semi-automatic horizontal baler,RTM400WS7280,Pressure,40 tons
+Balers,Semi-automatic horizontal baler,RTM1000WS110125,Pressure,100 tons
+Balers,Semi-automatic horizontal baler,RTM400WS7280,Main Motor Power,11 kW
+Balers,Semi-automatic horizontal baler,RTM1000WS110125,Main Motor Power,55 kW
+Balers,Semi-automatic horizontal baler,RTM400WS7280,Number of Belting,4 lines
+Balers,Semi-automatic horizontal baler,RTM1000WS110125,Number of Belting,5 lines
+Balers,Semi-automatic horizontal baler,RTM400WS7280,Feed Opening,1000 x 690 mm
+Balers,Semi-automatic horizontal baler,RTM1000WS110125,Feed Opening,2080 x 1076 mm
+Balers,Semi-automatic horizontal baler,RTM400WS7280,Bale Size,L x 720 x 800 mm
+Balers,Semi-automatic horizontal baler,RTM1000WS110125,Bale Size,L x 1100 x 1250 mm
+Balers,Semi-automatic horizontal baler,RTM400WS7280,Bale Density for OCC,350 – 450 kg/m3
+Balers,Semi-automatic horizontal baler,RTM1000WS110125,Bale Density for OCC,400 – 500 kg/m3
+Balers,Semi-automatic horizontal baler,RTM400WS7280,Throughput,0.5 – 1 ton/h
+Balers,Semi-automatic horizontal baler,RTM1000WS110125,Throughput,5 – 8 tons/h
+Balers,Semi-automatic horizontal baler,RTM400WS7280,Machine Weight,5 tons
+Balers,Semi-automatic horizontal baler,RTM1000WS110125,Machine Weight,16.5 tons
+Balers,Semi-automatic horizontal baler,RTM400WS7280,Overall Dimension,4800 x 1500 x 2000 mm
+Balers,Semi-automatic horizontal baler,RTM1000WS110125,Overall Dimension,9100 x 2500 x 4300 mm
+Balers,Vertical PET bottle and can baler,RTM-300KL,Pressure,30 Tons
+Balers,Vertical PET bottle and can baler,RTM-400KL,Pressure,40 Tons
+Balers,Vertical PET bottle and can baler,RTM-500KL,Pressure,50 Tons
+Balers,Vertical PET bottle and can baler,RTM-800KL,Pressure,80 Tons
+Balers,Vertical PET bottle and can baler,RTM-300KL,Feed Opening,800 x 500 mm
+Balers,Vertical PET bottle and can baler,RTM-400KL,Feed Opening,1000 x 500 mm
+Balers,Vertical PET bottle and can baler,RTM-500KL,Feed Opening,1100 x 500 mm
+Balers,Vertical PET bottle and can baler,RTM-800KL,Feed Opening,1200 x 500 mm
+Balers,Vertical PET bottle and can baler,RTM-300KL,Bale Size,800 x 600 x adjustable
+Balers,Vertical PET bottle and can baler,RTM-400KL,Bale Size,1000 x 600 x adjustable
+Balers,Vertical PET bottle and can baler,RTM-500KL,Bale Size,1100 x 700 x adjustable
+Balers,Vertical PET bottle and can baler,RTM-800KL,Bale Size,1200 x 800 x adjustable
+Balers,Vertical PET bottle and can baler,RTM-300KL,Bale Weight for PET,30 – 120 kg
+Balers,Vertical PET bottle and can baler,RTM-400KL,Bale Weight for PET,60 – 180 kg
+Balers,Vertical PET bottle and can baler,RTM-500KL,Bale Weight for PET,90 – 270 kg
+Balers,Vertical PET bottle and can baler,RTM-800KL,Bale Weight for PET,200 – 380 kg
+Balers,Vertical PET bottle and can baler,RTM-300KL,Power,5.5 kW
+Balers,Vertical PET bottle and can baler,RTM-400KL,Power,7.5 kW
+Balers,Vertical PET bottle and can baler,RTM-500KL,Power,7.5 kW
+Balers,Vertical PET bottle and can baler,RTM-800KL,Power,15 kW
+Balers,Vertical PET bottle and can baler,RTM-300KL,Machine Weight,Approx. 1400 kg
+Balers,Vertical PET bottle and can baler,RTM-400KL,Machine Weight,Approx. 1700 kg
+Balers,Vertical PET bottle and can baler,RTM-500KL,Machine Weight,Approx. 1900 kg
+Balers,Vertical PET bottle and can baler,RTM-800KL,Machine Weight,Approx. 2500 kg
+Balers,Vertical fiber and textile baler,RTM-1500LF11042,Pressure,150 tons
+Balers,Vertical fiber and textile baler,RTM-1500LF12080,Pressure,150 tons
+Balers,Vertical fiber and textile baler,RTM-1500LF11042,Feed Opening,1100 x 1400 mm
+Balers,Vertical fiber and textile baler,RTM-1500LF12080,Feed Opening,1200 x 500 mm
+Balers,Vertical fiber and textile baler,RTM-1500LF11042,Baling Chamber Height,2400 mm
+Balers,Vertical fiber and textile baler,RTM-1500LF12080,Baling Chamber Height,1500 mm
+Balers,Vertical fiber and textile baler,RTM-1500LF11042,Bale Size,1100 x 400 x 400-1000 mm
+Balers,Vertical fiber and textile baler,RTM-1500LF12080,Bale Size,1200 x 800 x 400-1000 mm
+Balers,Vertical fiber and textile baler,RTM-1500LF11042,Bale Weight,70 – 180 kg
+Balers,Vertical fiber and textile baler,RTM-1500LF12080,Bale Weight,100 – 250 kg
+Balers,Vertical fiber and textile baler,RTM-1500LF11042,Power,18.5 / 22 kW
+Balers,Vertical fiber and textile baler,RTM-1500LF12080,Power,18.5 / 22 kW
+Balers,Vertical fiber and textile baler,RTM-1500LF11042,Machine Weight,4500 kg
+Balers,Vertical fiber and textile baler,RTM-1500LF12080,Machine Weight,5000 kg
+Balers,Vertical fiber and textile baler,RTM-1500LF12080,Overall Dimension,3500 x 1300 x 3500 mm
+Conveyors,Belt conveyor,ERM-BC-600,Belt Width (mm),600 mm
+Conveyors,Belt conveyor,ERM-BC-800,Belt Width (mm),800 mm
+Conveyors,Belt conveyor,ERM-BC-1000,Belt Width (mm),1000 mm
+Conveyors,Belt conveyor,ERM-BC-1200,Belt Width (mm),1200 mm
+Conveyors,Belt conveyor,ERM-BC-600,Standard Length (m),4 – 8 m
+Conveyors,Belt conveyor,ERM-BC-800,Standard Length (m),6 – 12 m
+Conveyors,Belt conveyor,ERM-BC-1000,Standard Length (m),8 – 16 m
+Conveyors,Belt conveyor,ERM-BC-1200,Standard Length (m),10 – 20+ m
+Conveyors,Belt conveyor,ERM-BC-600,Conveying Angle,0° – 45° (Cleated)
+Conveyors,Belt conveyor,ERM-BC-800,Conveying Angle,0° – 45° (Cleated)
+Conveyors,Belt conveyor,ERM-BC-1000,Conveying Angle,0° – 40° (Cleated)
+Conveyors,Belt conveyor,ERM-BC-1200,Conveying Angle,0° – 35° (Cleated)
+Conveyors,Belt conveyor,ERM-BC-600,Motor Power (kW),1.5 – 3.0 kW
+Conveyors,Belt conveyor,ERM-BC-800,Motor Power (kW),3.0 – 5.5 kW
+Conveyors,Belt conveyor,ERM-BC-1000,Motor Power (kW),5.5 – 7.5 kW
+Conveyors,Belt conveyor,ERM-BC-1200,Motor Power (kW),7.5 – 11.0 kW
+Conveyors,Belt conveyor,ERM-BC-600,Belt Speed,0.1 – 1.5 m/s (Inverter / VFD Variable Speed)
+Conveyors,Belt conveyor,ERM-BC-800,Belt Speed,0.1 – 1.5 m/s (Inverter / VFD Variable Speed)
+Conveyors,Belt conveyor,ERM-BC-1000,Belt Speed,0.1 – 1.5 m/s (Inverter / VFD Variable Speed)
+Conveyors,Belt conveyor,ERM-BC-1200,Belt Speed,0.1 – 1.5 m/s (Inverter / VFD Variable Speed)
+Conveyors,Belt conveyor,ERM-BC-600,Belting Material,High-tensile PVC (4-8 mm) / Heavy-duty multi-ply vulcanized rubber / Oil-resistant PU
+Conveyors,Belt conveyor,ERM-BC-800,Belting Material,High-tensile PVC (4-8 mm) / Heavy-duty multi-ply vulcanized rubber / Oil-resistant PU
+Conveyors,Belt conveyor,ERM-BC-1000,Belting Material,High-tensile PVC (4-8 mm) / Heavy-duty multi-ply vulcanized rubber / Oil-resistant PU
+Conveyors,Belt conveyor,ERM-BC-1200,Belting Material,High-tensile PVC (4-8 mm) / Heavy-duty multi-ply vulcanized rubber / Oil-resistant PU
+Conveyors,Belt conveyor,ERM-BC-600,Optional Metal Detector Aperture,700 mm (W) x 300 mm (H)
+Conveyors,Belt conveyor,ERM-BC-800,Optional Metal Detector Aperture,900 mm (W) x 350 mm (H)
+Conveyors,Belt conveyor,ERM-BC-1000,Optional Metal Detector Aperture,1100 mm (W) x 400 mm (H)
+Conveyors,Belt conveyor,ERM-BC-1200,Optional Metal Detector Aperture,1300 mm (W) x 450 mm (H)
+Conveyors,Belt conveyor,ERM-BC-600,Detection Sensitivity (confirm by testing on the installed line),Ferrous (Fe) ≥ 0.8 mm | Non-Ferrous (Cu/Al) ≥ 1.2 mm | Stainless Steel (SS316) ≥ 1.5 mm
+Conveyors,Belt conveyor,ERM-BC-800,Detection Sensitivity (confirm by testing on the installed line),Ferrous (Fe) ≥ 0.8 mm | Non-Ferrous (Cu/Al) ≥ 1.2 mm | Stainless Steel (SS316) ≥ 1.5 mm
+Conveyors,Belt conveyor,ERM-BC-1000,Detection Sensitivity (confirm by testing on the installed line),Ferrous (Fe) ≥ 0.8 mm | Non-Ferrous (Cu/Al) ≥ 1.2 mm | Stainless Steel (SS316) ≥ 1.5 mm
+Conveyors,Belt conveyor,ERM-BC-1200,Detection Sensitivity (confirm by testing on the installed line),Ferrous (Fe) ≥ 0.8 mm | Non-Ferrous (Cu/Al) ≥ 1.2 mm | Stainless Steel (SS316) ≥ 1.5 mm
+Conveyors,Belt conveyor,ERM-BC-600,Detector Response,Alarm and stop signal; optional reject device. Verify stopping time and distance at commissioning for the operating speeds and loads.
+Conveyors,Belt conveyor,ERM-BC-800,Detector Response,Alarm and stop signal; optional reject device. Verify stopping time and distance at commissioning for the operating speeds and loads.
+Conveyors,Belt conveyor,ERM-BC-1000,Detector Response,Alarm and stop signal; optional reject device. Verify stopping time and distance at commissioning for the operating speeds and loads.
+Conveyors,Belt conveyor,ERM-BC-1200,Detector Response,Alarm and stop signal; optional reject device. Verify stopping time and distance at commissioning for the operating speeds and loads.
+Conveyors,Screw conveyor,ERM-SC 150,Screw Diameter,150 mm (6 in)
+Conveyors,Screw conveyor,ERM-SC 150,Conveying Capacity,500 kg/h – 5 t/h (Customized)
+Conveyors,Screw conveyor,ERM-SC 150,Conveying Length,2 – 15+ m (Customized)
+Conveyors,Screw conveyor,ERM-SC 150,Incline Angle,0° – 45°
+Conveyors,Screw conveyor,ERM-SC 150,Motor Power,1.5 – 18.5 kW (VFD Control)
+Conveyors,Screw conveyor,ERM-SC 150,Material Options,Carbon Steel / SUS304 / SUS316 / NM400 (Optional)
+Conveyors,Screw conveyor,ERM-SC 200,Screw Diameter,200 mm (8 in)
+Conveyors,Screw conveyor,ERM-SC 200,Conveying Capacity,500 kg/h – 5 t/h (Customized)
+Conveyors,Screw conveyor,ERM-SC 200,Conveying Length,2 – 15+ m (Customized)
+Conveyors,Screw conveyor,ERM-SC 200,Incline Angle,0° – 45°
+Conveyors,Screw conveyor,ERM-SC 200,Motor Power,1.5 – 18.5 kW (VFD Control)
+Conveyors,Screw conveyor,ERM-SC 200,Material Options,Carbon Steel / SUS304 / SUS316 / NM400 (Optional)
+Conveyors,Screw conveyor,ERM-SC 250,Screw Diameter,250 mm (10 in)
+Conveyors,Screw conveyor,ERM-SC 250,Conveying Capacity,500 kg/h – 5 t/h (Customized)
+Conveyors,Screw conveyor,ERM-SC 250,Conveying Length,2 – 15+ m (Customized)
+Conveyors,Screw conveyor,ERM-SC 250,Incline Angle,0° – 45°
+Conveyors,Screw conveyor,ERM-SC 250,Motor Power,1.5 – 18.5 kW (VFD Control)
+Conveyors,Screw conveyor,ERM-SC 250,Material Options,Carbon Steel / SUS304 / SUS316 / NM400 (Optional)
+Conveyors,Screw conveyor,ERM-SC 300,Screw Diameter,300 mm (12 in)
+Conveyors,Screw conveyor,ERM-SC 300,Conveying Capacity,500 kg/h – 5 t/h (Customized)
+Conveyors,Screw conveyor,ERM-SC 300,Conveying Length,2 – 15+ m (Customized)
+Conveyors,Screw conveyor,ERM-SC 300,Incline Angle,0° – 45°
+Conveyors,Screw conveyor,ERM-SC 300,Motor Power,1.5 – 18.5 kW (VFD Control)
+Conveyors,Screw conveyor,ERM-SC 300,Material Options,Carbon Steel / SUS304 / SUS316 / NM400 (Optional)
+Conveyors,Screw conveyor,ERM-SC 400,Screw Diameter,400 mm (16 in)
+Conveyors,Screw conveyor,ERM-SC 400,Conveying Capacity,500 kg/h – 5 t/h (Customized)
+Conveyors,Screw conveyor,ERM-SC 400,Conveying Length,2 – 15+ m (Customized)
+Conveyors,Screw conveyor,ERM-SC 400,Incline Angle,0° – 45°
+Conveyors,Screw conveyor,ERM-SC 400,Motor Power,1.5 – 18.5 kW (VFD Control)
+Conveyors,Screw conveyor,ERM-SC 400,Material Options,Carbon Steel / SUS304 / SUS316 / NM400 (Optional)
+Dryers and dewatering,Film centrifugal dryer,CFD-400,Motor Power,37 kW
+Dryers and dewatering,Film centrifugal dryer,CFD-400,Main Shaft Dia.,400 mm
+Dryers and dewatering,Film centrifugal dryer,CFD-400,Rotating Speed,1400 RPM
+Dryers and dewatering,Film centrifugal dryer,CFD-400,Capacity,400–800 kg/h
+Dryers and dewatering,Film centrifugal dryer,CFD-550,Motor Power,45 kW
+Dryers and dewatering,Film centrifugal dryer,CFD-550,Main Shaft Dia.,550 mm
+Dryers and dewatering,Film centrifugal dryer,CFD-550,Rotating Speed,1200 RPM
+Dryers and dewatering,Film centrifugal dryer,CFD-550,Capacity,600–1000 kg/h
+Dryers and dewatering,Film centrifugal dryer,CFD-750,Motor Power,55 kW
+Dryers and dewatering,Film centrifugal dryer,CFD-750,Main Shaft Dia.,750 mm
+Dryers and dewatering,Film centrifugal dryer,CFD-750,Rotating Speed,1080 RPM
+Dryers and dewatering,Film centrifugal dryer,CFD-750,Capacity,1200–2000 kg/h
+Dryers and dewatering,Film squeezer and densifier,ERM-250C,Screw Diameter,250 mm
+Dryers and dewatering,Film squeezer and densifier,ERM-250C,Applicable Material,PP / PE Film and Woven Bags
+Dryers and dewatering,Film squeezer and densifier,ERM-250C,Output,200–350 kg/h
+Dryers and dewatering,Film squeezer and densifier,ERM-300S,Screw Diameter,300 mm
+Dryers and dewatering,Film squeezer and densifier,ERM-300S,Applicable Material,PP / PE Film and Woven Bags
+Dryers and dewatering,Film squeezer and densifier,ERM-300S,Output,400–550 kg/h
+Dryers and dewatering,Film squeezer and densifier,ERM-320P,Screw Diameter,320 mm
+Dryers and dewatering,Film squeezer and densifier,ERM-320P,Applicable Material,PP / PE Film and Woven Bags
+Dryers and dewatering,Film squeezer and densifier,ERM-320P,Output,600–750 kg/h
+Dryers and dewatering,Film squeezer and densifier,ERM-350M,Screw Diameter,350 mm
+Dryers and dewatering,Film squeezer and densifier,ERM-350M,Applicable Material,PP / PE Film and Woven Bags
+Dryers and dewatering,Film squeezer and densifier,ERM-350M,Output,800–1000 kg/h
+Dryers and dewatering,Rigid flake centrifugal dryer,EC-CD400,Motor Power,37 kW
+Dryers and dewatering,Rigid flake centrifugal dryer,EC-CD400,Main Shaft Diameter,400 mm
+Dryers and dewatering,Rigid flake centrifugal dryer,EC-CD400,Rotating Speed,1400 RPM
+Dryers and dewatering,Rigid flake centrifugal dryer,EC-CD400,Capacity (kg/h),400 – 800
+Dryers and dewatering,Rigid flake centrifugal dryer,EC-CD550,Motor Power,45 kW
+Dryers and dewatering,Rigid flake centrifugal dryer,EC-CD550,Main Shaft Diameter,550 mm
+Dryers and dewatering,Rigid flake centrifugal dryer,EC-CD550,Rotating Speed,1200 RPM
+Dryers and dewatering,Rigid flake centrifugal dryer,EC-CD550,Capacity (kg/h),600 – 1000
+Dryers and dewatering,Rigid flake centrifugal dryer,EC-CD750,Motor Power,55 kW
+Dryers and dewatering,Rigid flake centrifugal dryer,EC-CD750,Main Shaft Diameter,750 mm
+Dryers and dewatering,Rigid flake centrifugal dryer,EC-CD750,Rotating Speed,1080 RPM
+Dryers and dewatering,Rigid flake centrifugal dryer,EC-CD750,Capacity (kg/h),1200 – 2000
+Dryers and dewatering,Thermal dryer,ERM-TDR-800,Target Materials,"PET, HDPE, PP Flakes & Regrind"
+Dryers and dewatering,Thermal dryer,ERM-TDR-1200,Target Materials,"PET, HDPE, PP, ABS Rigid Plastics"
+Dryers and dewatering,Thermal dryer,ERM-TDR-800,Process Type,Hot-air pneumatic pipeline + cyclone
+Dryers and dewatering,Thermal dryer,ERM-TDR-1200,Process Type,Hot-air pneumatic pipeline + cyclone
+Dryers and dewatering,Thermal dryer,ERM-TDR-800,Heating Power,36 kW (Electric)
+Dryers and dewatering,Thermal dryer,ERM-TDR-1200,Heating Power,72 kW (Electric)
+Dryers and dewatering,Thermal dryer,ERM-TDR-800,Fan / Blower Power,5.5 kW
+Dryers and dewatering,Thermal dryer,ERM-TDR-1200,Fan / Blower Power,11 kW
+Dryers and dewatering,Thermal dryer,ERM-TDR-800,Pipeline Diameter,159 mm
+Dryers and dewatering,Thermal dryer,ERM-TDR-1200,Pipeline Diameter,219 mm (wall thickness 2 mm)
+Dryers and dewatering,Thermal dryer,ERM-TDR-800,Pipeline Length,15–20 meters (customizable)
+Dryers and dewatering,Thermal dryer,ERM-TDR-1200,Pipeline Length,30 meters (insulated)
+Dryers and dewatering,Thermal dryer,ERM-TDR-800,Material Contact Parts,SUS304 Stainless Steel
+Dryers and dewatering,Thermal dryer,ERM-TDR-1200,Material Contact Parts,SUS304 Stainless Steel
+Dryers and dewatering,Thermal dryer,ERM-TDR-800,Stage Outlet Moisture,<1–3% (material dependent)
+Dryers and dewatering,Thermal dryer,ERM-TDR-1200,Stage Outlet Moisture,<1–2% target under suitable conditions
+Dryers and dewatering,Thermal dryer,ERM-TDR-800,Reference Throughput,300–600 kg/h
+Dryers and dewatering,Thermal dryer,ERM-TDR-1200,Reference Throughput,800–1500 kg/h
+Dryers and dewatering,Thermal dryer,ERM-TDR-800,Support Frame,Structural carbon steel
+Dryers and dewatering,Thermal dryer,ERM-TDR-1200,Support Frame,Carbon Steel (60x60x3 mm)
+EPS foam,EPS cold compactor,ERM-FC-150,Throughput,40–50 kg/h
+EPS foam,EPS cold compactor,ERM-FC-150,Feed Opening,612 × 500 mm
+EPS foam,EPS cold compactor,ERM-FC-150,Screw Diameter,Φ189 mm
+EPS foam,EPS cold compactor,ERM-FC-150,Main Motor,4 kW
+EPS foam,EPS cold compactor,ERM-FC-150,Block Cross-Section,150 × 150 mm
+EPS foam,EPS cold compactor,ERM-FC-150,Volume Reduction,30:1–50:1
+EPS foam,EPS cold compactor,ERM-FC-250,Throughput,80–100 kg/h
+EPS foam,EPS cold compactor,ERM-FC-250,Feed Opening,"1,000 × 600 mm"
+EPS foam,EPS cold compactor,ERM-FC-250,Screw Diameter,Φ290 mm
+EPS foam,EPS cold compactor,ERM-FC-250,Main Motor,7.5 kW
+EPS foam,EPS cold compactor,ERM-FC-250,Block Cross-Section,250 × 250 mm
+EPS foam,EPS cold compactor,ERM-FC-250,Volume Reduction,30:1–50:1
+EPS foam,EPS cold compactor,ERM-FC-380,Throughput,150–200 kg/h
+EPS foam,EPS cold compactor,ERM-FC-380,Feed Opening,"1,000 × 600 mm"
+EPS foam,EPS cold compactor,ERM-FC-380,Screw Diameter,Φ350 mm
+EPS foam,EPS cold compactor,ERM-FC-380,Main Motor,15 kW
+EPS foam,EPS cold compactor,ERM-FC-380,Block Cross-Section,380 × 380 mm
+EPS foam,EPS cold compactor,ERM-FC-380,Volume Reduction,30:1–50:1
+EPS foam,EPS hot-melt densifier,GL-HM100,Screw Diameter,Φ100 mm
+EPS foam,EPS hot-melt densifier,GL-HM200,Screw Diameter,Φ180 → Φ120 mm (tapered)
+EPS foam,EPS hot-melt densifier,GL-HM400,Screw Diameter,Φ180 → Φ120 mm (tapered)
+EPS foam,EPS hot-melt densifier,GL-HM100,Screw Length,"1,050 mm"
+EPS foam,EPS hot-melt densifier,GL-HM200,Screw Length,"2,500 mm"
+EPS foam,EPS hot-melt densifier,GL-HM400,Screw Length,"2,500 mm"
+EPS foam,EPS hot-melt densifier,GL-HM100,Screw Speed,150 r/min
+EPS foam,EPS hot-melt densifier,GL-HM200,Screw Speed,110 r/min
+EPS foam,EPS hot-melt densifier,GL-HM400,Screw Speed,110 r/min
+EPS foam,EPS hot-melt densifier,GL-HM100,Output Capacity,40–50 kg/h
+EPS foam,EPS hot-melt densifier,GL-HM200,Output Capacity,80–120 kg/h
+EPS foam,EPS hot-melt densifier,GL-HM400,Output Capacity,180–200 kg/h
+EPS foam,EPS hot-melt densifier,GL-HM100,Screen Mesh Size,40 mm
+EPS foam,EPS hot-melt densifier,GL-HM200,Screen Mesh Size,50 mm
+EPS foam,EPS hot-melt densifier,GL-HM400,Screen Mesh Size,50 mm
+EPS foam,EPS hot-melt densifier,GL-HM100,Motor Power,5.5 kW
+EPS foam,EPS hot-melt densifier,GL-HM200,Motor Power,15 kW
+EPS foam,EPS hot-melt densifier,GL-HM400,Motor Power,22 kW
+EPS foam,EPS hot-melt densifier,GL-HM100,Heating Power,4 kW
+EPS foam,EPS hot-melt densifier,GL-HM200,Heating Power,10 kW
+EPS foam,EPS hot-melt densifier,GL-HM400,Heating Power,14 kW
+EPS foam,EPS hot-melt densifier,GL-HM100,Crushing Power,1.5 kW
+EPS foam,EPS hot-melt densifier,GL-HM200,Crushing Power,2.2 + 2.2 kW
+EPS foam,EPS hot-melt densifier,GL-HM400,Crushing Power,8.8 kW (4×2.2)
+EPS foam,EPS hot-melt densifier,GL-HM100,Dimensions (L×W×H),"1,410×1,085×1,600 mm"
+EPS foam,EPS hot-melt densifier,GL-HM200,Dimensions (L×W×H),"2,030×1,400×2,050 mm"
+EPS foam,EPS hot-melt densifier,GL-HM400,Dimensions (L×W×H),"3,400×1,880×2,550 mm"
+EPS foam,EPS hot-melt densifier,GL-HM100,Weight,"1,000 kg"
+EPS foam,EPS hot-melt densifier,GL-HM200,Weight,"1,800 kg"
+EPS foam,EPS hot-melt densifier,GL-HM400,Weight,"2,500 kg"
+Granulators,Extra-large rigid plastic granulator,SW-600,Motor Power,37 kW
+Granulators,Extra-large rigid plastic granulator,SW-600,Rotary Blades,3 x 2
+Granulators,Extra-large rigid plastic granulator,SW-600,Fixed Blades,2 x 2
+Granulators,Extra-large rigid plastic granulator,SW-600,Chamber Size,600 mm
+Granulators,Extra-large rigid plastic granulator,SW-600,Capacity (kg/h),~300
+Granulators,Extra-large rigid plastic granulator,SW-800,Motor Power,55 kW
+Granulators,Extra-large rigid plastic granulator,SW-800,Rotary Blades,3 x 3
+Granulators,Extra-large rigid plastic granulator,SW-800,Fixed Blades,2 x 2
+Granulators,Extra-large rigid plastic granulator,SW-800,Chamber Size,800 mm
+Granulators,Extra-large rigid plastic granulator,SW-800,Capacity (kg/h),~600
+Granulators,Extra-large rigid plastic granulator,SW-1000,Motor Power,75 kW
+Granulators,Extra-large rigid plastic granulator,SW-1000,Rotary Blades,3 x 3
+Granulators,Extra-large rigid plastic granulator,SW-1000,Fixed Blades,2 x 2
+Granulators,Extra-large rigid plastic granulator,SW-1000,Chamber Size,1000 mm
+Granulators,Extra-large rigid plastic granulator,SW-1000,Capacity (kg/h),~1000
+Granulators,Extra-large rigid plastic granulator,SW-1200,Motor Power,90 kW
+Granulators,Extra-large rigid plastic granulator,SW-1200,Rotary Blades,3 x 4
+Granulators,Extra-large rigid plastic granulator,SW-1200,Fixed Blades,2 x 3
+Granulators,Extra-large rigid plastic granulator,SW-1200,Chamber Size,1200 mm
+Granulators,Extra-large rigid plastic granulator,SW-1200,Capacity (kg/h),~1200
+Granulators,Horizontal tray and sheet crusher,ECH-560,Rotor Diameter (mm),380
+Granulators,Horizontal tray and sheet crusher,ECH-560,Rotor Length (mm),500–550
+Granulators,Horizontal tray and sheet crusher,ECH-560,Motor Power (kW),22–37
+Granulators,Horizontal tray and sheet crusher,ECH-560,Capacity (kg/h),250–350
+Granulators,Horizontal tray and sheet crusher,ECH-560,Moving Blades,10
+Granulators,Horizontal tray and sheet crusher,ECH-730,Rotor Diameter (mm),450
+Granulators,Horizontal tray and sheet crusher,ECH-730,Rotor Length (mm),600–800
+Granulators,Horizontal tray and sheet crusher,ECH-730,Motor Power (kW),55–75
+Granulators,Horizontal tray and sheet crusher,ECH-730,Capacity (kg/h),450–700
+Granulators,Horizontal tray and sheet crusher,ECH-730,Moving Blades,10
+Granulators,Horizontal tray and sheet crusher,ECH-1000,Rotor Diameter (mm),560
+Granulators,Horizontal tray and sheet crusher,ECH-1000,Rotor Length (mm),900–1200
+Granulators,Horizontal tray and sheet crusher,ECH-1000,Motor Power (kW),90–110
+Granulators,Horizontal tray and sheet crusher,ECH-1000,Capacity (kg/h),850–1200
+Granulators,Horizontal tray and sheet crusher,ECH-1000,Moving Blades,10
+Granulators,Vertical pipe and profile crusher,VGP500,Rotor Diameter (mm),500
+Granulators,Vertical pipe and profile crusher,VGP500,Fixed Blades,2
+Granulators,Vertical pipe and profile crusher,VGP500,Rotating Blades,5
+Granulators,Vertical pipe and profile crusher,VGP500,Capacity (kg/h),450–500
+Granulators,Vertical pipe and profile crusher,VGP500,Motor Power (kW),22
+Granulators,Vertical pipe and profile crusher,VGP730,Rotor Diameter (mm),730
+Granulators,Vertical pipe and profile crusher,VGP730,Fixed Blades,4
+Granulators,Vertical pipe and profile crusher,VGP730,Rotating Blades,10
+Granulators,Vertical pipe and profile crusher,VGP730,Capacity (kg/h),700–800
+Granulators,Vertical pipe and profile crusher,VGP730,Motor Power (kW),55
+Granulators,Vertical pipe and profile crusher,VGP830,Rotor Diameter (mm),830
+Granulators,Vertical pipe and profile crusher,VGP830,Fixed Blades,4
+Granulators,Vertical pipe and profile crusher,VGP830,Rotating Blades,14
+Granulators,Vertical pipe and profile crusher,VGP830,Capacity (kg/h),800–900
+Granulators,Vertical pipe and profile crusher,VGP830,Motor Power (kW),75
+Granulators,Vertical pipe and profile crusher,VGP900,Rotor Diameter (mm),900
+Granulators,Vertical pipe and profile crusher,VGP900,Fixed Blades,4
+Granulators,Vertical pipe and profile crusher,VGP900,Rotating Blades,14
+Granulators,Vertical pipe and profile crusher,VGP900,Capacity (kg/h),1100–1200
+Granulators,Vertical pipe and profile crusher,VGP900,Motor Power (kW),110
+Granulators,Wet plastic granulator,ERM-WPG-500,Rotor Diameter,500 mm
+Granulators,Wet plastic granulator,ERM-WPG-500,Rotating Speed,550 RPM
+Granulators,Wet plastic granulator,ERM-WPG-500,Motor Power,45 kW
+Granulators,Wet plastic granulator,ERM-WPG-500,Blade Material,SKD11 / D2
+Granulators,Wet plastic granulator,ERM-WPG-500,Capacity (kg/h),500 – 800
+Granulators,Wet plastic granulator,ERM-WPG-600,Rotor Diameter,600 mm
+Granulators,Wet plastic granulator,ERM-WPG-600,Rotating Speed,500 RPM
+Granulators,Wet plastic granulator,ERM-WPG-600,Motor Power,55 kW
+Granulators,Wet plastic granulator,ERM-WPG-600,Blade Material,SKD11 / D2
+Granulators,Wet plastic granulator,ERM-WPG-600,Capacity (kg/h),800 – 1500
+Granulators,Wet plastic granulator,ERM-WPG-700,Rotor Diameter,700 mm
+Granulators,Wet plastic granulator,ERM-WPG-700,Rotating Speed,428 RPM
+Granulators,Wet plastic granulator,ERM-WPG-700,Motor Power,90 kW
+Granulators,Wet plastic granulator,ERM-WPG-700,Blade Material,SKD11 / D2
+Granulators,Wet plastic granulator,ERM-WPG-700,Capacity (kg/h),1500 – 2000
+Granulators,Wet plastic granulator,ERM-WPG-800,Rotor Diameter,800 mm
+Granulators,Wet plastic granulator,ERM-WPG-800,Rotating Speed,370 RPM
+Granulators,Wet plastic granulator,ERM-WPG-800,Motor Power,110 kW
+Granulators,Wet plastic granulator,ERM-WPG-800,Blade Material,SKD11 / D2
+Granulators,Wet plastic granulator,ERM-WPG-800,Capacity (kg/h),2000 – 2500
+Pelletizers,BOPP film pelletizing line,EMGL85,Screw Diameter,85 mm
+Pelletizers,BOPP film pelletizing line,EMGL85,Output (kg/h),180 – 250
+Pelletizers,BOPP film pelletizing line,EMGL100,Screw Diameter,100 mm
+Pelletizers,BOPP film pelletizing line,EMGL100,Output (kg/h),300 – 400
+Pelletizers,BOPP film pelletizing line,EMGL130,Screw Diameter,130 mm
+Pelletizers,BOPP film pelletizing line,EMGL130,Output (kg/h),500 – 600
+Pelletizers,BOPP film pelletizing line,EMGL160,Screw Diameter,160 mm
+Pelletizers,BOPP film pelletizing line,EMGL160,Output (kg/h),700 – 800
+Pelletizers,BOPP film pelletizing line,EMGL180,Screw Diameter,180 mm
+Pelletizers,BOPP film pelletizing line,EMGL180,Output (kg/h),1000 – 1500
+Pelletizers,Cutter-compactor pelletizing line,ML85-100,Compactor Volume,300 L
+Pelletizers,Cutter-compactor pelletizing line,ML85-100,Motor Power,37-45 kW
+Pelletizers,Cutter-compactor pelletizing line,ML85-100,Screw Diameter,85 mm / 100 mm
+Pelletizers,Cutter-compactor pelletizing line,ML85-100,L/D Ratio,28-33:1 / 10:1
+Pelletizers,Cutter-compactor pelletizing line,ML85-100,Capacity,150-200 kg/h
+Pelletizers,Cutter-compactor pelletizing line,ML100-120,Compactor Volume,500 L
+Pelletizers,Cutter-compactor pelletizing line,ML100-120,Motor Power,55-75 kW
+Pelletizers,Cutter-compactor pelletizing line,ML100-120,Screw Diameter,100 mm / 120 mm
+Pelletizers,Cutter-compactor pelletizing line,ML100-120,L/D Ratio,28-33:1 / 10:1
+Pelletizers,Cutter-compactor pelletizing line,ML100-120,Capacity,250-350 kg/h
+Pelletizers,Cutter-compactor pelletizing line,ML130-150,Compactor Volume,800 L
+Pelletizers,Cutter-compactor pelletizing line,ML130-150,Motor Power,90-110 kW
+Pelletizers,Cutter-compactor pelletizing line,ML130-150,Screw Diameter,130 mm / 150 mm
+Pelletizers,Cutter-compactor pelletizing line,ML130-150,L/D Ratio,28-33:1 / 10-12:1
+Pelletizers,Cutter-compactor pelletizing line,ML130-150,Capacity,400-550 kg/h
+Pelletizers,Cutter-compactor pelletizing line,ML150-160,Compactor Volume,950 L
+Pelletizers,Cutter-compactor pelletizing line,ML150-160,Motor Power,110-132 kW
+Pelletizers,Cutter-compactor pelletizing line,ML150-160,Screw Diameter,150 mm / 160 mm
+Pelletizers,Cutter-compactor pelletizing line,ML150-160,L/D Ratio,28-33:1 / 12:1
+Pelletizers,Cutter-compactor pelletizing line,ML150-160,Capacity,500-650 kg/h
+Pelletizers,Cutter-compactor pelletizing line,ML160-180,Compactor Volume,1100 L
+Pelletizers,Cutter-compactor pelletizing line,ML160-180,Motor Power,110-132 kW
+Pelletizers,Cutter-compactor pelletizing line,ML160-180,Screw Diameter,160 mm / 180 mm
+Pelletizers,Cutter-compactor pelletizing line,ML160-180,L/D Ratio,28-33:1 / 12:1
+Pelletizers,Cutter-compactor pelletizing line,ML160-180,Capacity,700-900 kg/h
+Pelletizers,Cutter-compactor pelletizing line,ML180-200,Compactor Volume,1100 L
+Pelletizers,Cutter-compactor pelletizing line,ML180-200,Motor Power,160-185 kW
+Pelletizers,Cutter-compactor pelletizing line,ML180-200,Screw Diameter,180 mm / 200 mm
+Pelletizers,Cutter-compactor pelletizing line,ML180-200,L/D Ratio,28-33:1 / 12:1
+Pelletizers,Cutter-compactor pelletizing line,ML180-200,Capacity,900-1200 kg/h
+Pelletizers,EPS foam pelletizing line,EPS-150,Capacity,120 – 150 kg/h
+Pelletizers,EPS foam pelletizing line,EPS-150,Crusher Power,7.5 kW
+Pelletizers,EPS foam pelletizing line,EPS-150,Main Extruder Power,22 kW
+Pelletizers,EPS foam pelletizing line,EPS-150,Total Power,Approx. 45 kW
+Pelletizers,EPS foam pelletizing line,EPS-200,Capacity,180 – 220 kg/h
+Pelletizers,EPS foam pelletizing line,EPS-200,Crusher Power,11 kW
+Pelletizers,EPS foam pelletizing line,EPS-200,Main Extruder Power,37 kW
+Pelletizers,EPS foam pelletizing line,EPS-200,Total Power,Approx. 65 kW
+Pelletizers,EPS foam pelletizing line,EPS-300,Capacity,250 – 300 kg/h
+Pelletizers,EPS foam pelletizing line,EPS-300,Crusher Power,15 kW
+Pelletizers,EPS foam pelletizing line,EPS-300,Main Extruder Power,55 kW
+Pelletizers,EPS foam pelletizing line,EPS-300,Total Power,Approx. 90 kW
+Pelletizers,EVA foam pelletizing line,EVA-Repro-85,Screw Diameter (mm),85
+Pelletizers,EVA foam pelletizing line,EVA-Repro-85,Motor Power (kW),37 – 45
+Pelletizers,EVA foam pelletizing line,EVA-Repro-85,Typical Output (kg/h),180 – 250
+Pelletizers,EVA foam pelletizing line,EVA-Repro-100,Screw Diameter (mm),100
+Pelletizers,EVA foam pelletizing line,EVA-Repro-100,Motor Power (kW),55 – 75
+Pelletizers,EVA foam pelletizing line,EVA-Repro-100,Typical Output (kg/h),300 – 450
+Pelletizers,EVA foam pelletizing line,EVA-Repro-120,Screw Diameter (mm),120
+Pelletizers,EVA foam pelletizing line,EVA-Repro-120,Motor Power (kW),90 – 110
+Pelletizers,EVA foam pelletizing line,EVA-Repro-120,Typical Output (kg/h),500 – 650
+Pelletizers,EVA foam pelletizing line,EVA-Repro-160,Screw Diameter (mm),160
+Pelletizers,EVA foam pelletizing line,EVA-Repro-160,Motor Power (kW),132 – 160
+Pelletizers,EVA foam pelletizing line,EVA-Repro-160,Typical Output (kg/h),800 – 1000
+Pelletizers,PET flake single-screw pelletizer,SJ-90,Capacity,150 – 250 kg/h
+Pelletizers,PET flake single-screw pelletizer,SJ-90,Extruder Power,55 – 75 kW
+Pelletizers,PET flake single-screw pelletizer,SJ-90,Application,PET Bottle Flakes
+Pelletizers,PET flake single-screw pelletizer,SJ-120,Capacity,250 – 400 kg/h
+Pelletizers,PET flake single-screw pelletizer,SJ-120,Extruder Power,90 – 132 kW
+Pelletizers,PET flake single-screw pelletizer,SJ-120,Application,PET Bottle Flakes
+Pelletizers,PET flake single-screw pelletizer,SJ-150,Capacity,400 – 600 kg/h
+Pelletizers,PET flake single-screw pelletizer,SJ-150,Extruder Power,160 – 220 kW
+Pelletizers,PET flake single-screw pelletizer,SJ-150,Application,PET Bottle Flakes
+Pelletizers,PP meltblown pelletizing line,SJ85,Screw Dia. (mm),85
+Pelletizers,PP meltblown pelletizing line,SJ85,Compactor Power,37 kW
+Pelletizers,PP meltblown pelletizing line,SJ85,Extruder Power,45 kW
+Pelletizers,PP meltblown pelletizing line,SJ85,Capacity,160 – 220 kg/h
+Pelletizers,PP meltblown pelletizing line,SJ100,Screw Dia. (mm),100
+Pelletizers,PP meltblown pelletizing line,SJ100,Compactor Power,55 kW
+Pelletizers,PP meltblown pelletizing line,SJ100,Extruder Power,90 kW
+Pelletizers,PP meltblown pelletizing line,SJ100,Capacity,300 – 380 kg/h
+Pelletizers,PP meltblown pelletizing line,SJ120,Screw Dia. (mm),120
+Pelletizers,PP meltblown pelletizing line,SJ120,Compactor Power,90 kW
+Pelletizers,PP meltblown pelletizing line,SJ120,Extruder Power,132 kW
+Pelletizers,PP meltblown pelletizing line,SJ120,Capacity,450 – 550 kg/h
+Pelletizers,PP meltblown pelletizing line,SJ160,Screw Dia. (mm),160
+Pelletizers,PP meltblown pelletizing line,SJ160,Compactor Power,132 kW
+Pelletizers,PP meltblown pelletizing line,SJ160,Extruder Power,250 kW
+Pelletizers,PP meltblown pelletizing line,SJ160,Capacity,800 – 1000 kg/h
+Pelletizers,PP/PE film pelletizer,EMP2-85,Capacity,100 – 200 kg/h
+Pelletizers,PP/PE film pelletizer,EMP2-85,L/D Ratio,33:1
+Pelletizers,PP/PE film pelletizer,EMP2-85,Compactor Power,37 kW
+Pelletizers,PP/PE film pelletizer,EMP2-85,Main Extruder Power,55 kW
+Pelletizers,PP/PE film pelletizer,EMP2-85,Staff Required,2 – 3
+Pelletizers,PP/PE film pelletizer,EMP2-100,Capacity,200 – 300 kg/h
+Pelletizers,PP/PE film pelletizer,EMP2-100,L/D Ratio,33:1
+Pelletizers,PP/PE film pelletizer,EMP2-100,Compactor Power,45 kW
+Pelletizers,PP/PE film pelletizer,EMP2-100,Main Extruder Power,75 kW
+Pelletizers,PP/PE film pelletizer,EMP2-100,Staff Required,2 – 3
+Pelletizers,PP/PE film pelletizer,EMP2-120,Capacity,300 – 400 kg/h
+Pelletizers,PP/PE film pelletizer,EMP2-120,L/D Ratio,33:1
+Pelletizers,PP/PE film pelletizer,EMP2-120,Compactor Power,55 kW
+Pelletizers,PP/PE film pelletizer,EMP2-120,Main Extruder Power,90 – 110 kW
+Pelletizers,PP/PE film pelletizer,EMP2-120,Staff Required,2 – 3
+Pelletizers,PP/PE film pelletizer,EMP2-150,Capacity,500 – 600 kg/h
+Pelletizers,PP/PE film pelletizer,EMP2-150,L/D Ratio,36:1
+Pelletizers,PP/PE film pelletizer,EMP2-150,Compactor Power,110 kW
+Pelletizers,PP/PE film pelletizer,EMP2-150,Main Extruder Power,185 kW
+Pelletizers,PP/PE film pelletizer,EMP2-150,Staff Required,2 – 3
+Pelletizers,PP/PE film pelletizer,EMP2-160,Capacity,700 – 800 kg/h
+Pelletizers,PP/PE film pelletizer,EMP2-160,L/D Ratio,36:1
+Pelletizers,PP/PE film pelletizer,EMP2-160,Compactor Power,132 kW
+Pelletizers,PP/PE film pelletizer,EMP2-160,Main Extruder Power,220 kW
+Pelletizers,PP/PE film pelletizer,EMP2-160,Staff Required,2 – 3
+Pelletizers,PP/PE film pelletizer,EMP2-180,Capacity,800 – 1000 kg/h
+Pelletizers,PP/PE film pelletizer,EMP2-180,L/D Ratio,36:1
+Pelletizers,PP/PE film pelletizer,EMP2-180,Compactor Power,180 kW
+Pelletizers,PP/PE film pelletizer,EMP2-180,Main Extruder Power,280 – 315 kW
+Pelletizers,PP/PE film pelletizer,EMP2-180,Staff Required,2 – 3
+Pelletizers,Plastic film agglomerator,ERM-AG-200,Reference Capacity,100 – 150 kg/h
+Pelletizers,Plastic film agglomerator,ERM-AG-200,Main Motor Power,37 kW
+Pelletizers,Plastic film agglomerator,ERM-AG-200,Tank Diameter,500 mm
+Pelletizers,Plastic film agglomerator,ERM-AG-200,Tank Height,1200 mm
+Pelletizers,Plastic film agglomerator,ERM-AG-500,Reference Capacity,250 – 350 kg/h
+Pelletizers,Plastic film agglomerator,ERM-AG-500,Main Motor Power,75 kW
+Pelletizers,Plastic film agglomerator,ERM-AG-500,Tank Diameter,600 mm
+Pelletizers,Plastic film agglomerator,ERM-AG-500,Tank Height,2800 mm
+Pelletizers,Plastic film agglomerator,ERM-AG-800,Reference Capacity,500 – 600 kg/h
+Pelletizers,Plastic film agglomerator,ERM-AG-800,Main Motor Power,110 kW
+Pelletizers,Plastic film agglomerator,ERM-AG-800,Tank Diameter,675 mm
+Pelletizers,Plastic film agglomerator,ERM-AG-800,Tank Height,3800 mm
+Pelletizers,Rigid PP/HDPE flake pelletizer,RPP-90,Screw Diameter,90 / 80 mm
+Pelletizers,Rigid PP/HDPE flake pelletizer,RPP-90,Output Capacity,200 – 300 kg/h
+Pelletizers,Rigid PP/HDPE flake pelletizer,RPP-90,Application,PP/HDPE Crushed Regrind
+Pelletizers,Rigid PP/HDPE flake pelletizer,RPP-100,Screw Diameter,100 / 90 mm
+Pelletizers,Rigid PP/HDPE flake pelletizer,RPP-100,Output Capacity,300 – 400 kg/h
+Pelletizers,Rigid PP/HDPE flake pelletizer,RPP-100,Application,PP/HDPE Crushed Regrind
+Pelletizers,Rigid PP/HDPE flake pelletizer,RPP-120,Screw Diameter,120 / 110 mm
+Pelletizers,Rigid PP/HDPE flake pelletizer,RPP-120,Output Capacity,400 – 500 kg/h
+Pelletizers,Rigid PP/HDPE flake pelletizer,RPP-120,Application,PP/HDPE Crushed Regrind
+Pelletizers,Rigid PP/HDPE flake pelletizer,RPP-150,Screw Diameter,150 / 140 mm
+Pelletizers,Rigid PP/HDPE flake pelletizer,RPP-150,Output Capacity,600 – 800 kg/h
+Pelletizers,Rigid PP/HDPE flake pelletizer,RPP-150,Application,PP/HDPE Crushed Regrind
+Pelletizers,Rigid PP/HDPE flake pelletizer,RPP-180,Screw Diameter,180 / 170 mm
+Pelletizers,Rigid PP/HDPE flake pelletizer,RPP-180,Output Capacity,800 – 1000 kg/h
+Pelletizers,Rigid PP/HDPE flake pelletizer,RPP-180,Application,PP/HDPE Crushed Regrind
+Pelletizers,Single-screw pelletizer,SJ-100,Screw Diameter,100 mm
+Pelletizers,Single-screw pelletizer,SJ-100,L/D,20 / 32
+Pelletizers,Single-screw pelletizer,SJ-100,Driving Motor,45 – 55 kW
+Pelletizers,Single-screw pelletizer,SJ-100,Output,100 – 200 kg/h
+Pelletizers,Single-screw pelletizer,SJ-120,Screw Diameter,120 mm
+Pelletizers,Single-screw pelletizer,SJ-120,L/D,20 / 32
+Pelletizers,Single-screw pelletizer,SJ-120,Driving Motor,55 – 75 kW
+Pelletizers,Single-screw pelletizer,SJ-120,Output,100 – 200 kg/h
+Pelletizers,Single-screw pelletizer,SJ-150,Screw Diameter,150 mm
+Pelletizers,Single-screw pelletizer,SJ-150,L/D,20 / 32
+Pelletizers,Single-screw pelletizer,SJ-150,Driving Motor,75 – 90 kW
+Pelletizers,Single-screw pelletizer,SJ-150,Output,200 – 300 kg/h
+Pelletizers,Single-screw pelletizer,SJ-180,Screw Diameter,180 mm
+Pelletizers,Single-screw pelletizer,SJ-180,L/D,20 / 32
+Pelletizers,Single-screw pelletizer,SJ-180,Driving Motor,90 – 132 kW
+Pelletizers,Single-screw pelletizer,SJ-180,Output,200 – 400 kg/h
+Pelletizers,Single-screw pelletizer,SJ-200,Screw Diameter,200 mm
+Pelletizers,Single-screw pelletizer,SJ-200,L/D,20 / 32
+Pelletizers,Single-screw pelletizer,SJ-200,Driving Motor,160 – 280 kW
+Pelletizers,Single-screw pelletizer,SJ-200,Output,600 – 800 kg/h
+Pelletizers,Twin-screw compounding line,GTS52/120,Extruder,GTE52 / SJ120
+Pelletizers,Twin-screw compounding line,GTS52/120,Screw Diameter,51.4 / 120 mm
+Pelletizers,Twin-screw compounding line,GTS52/120,Screw Speed,600 / 85 rpm
+Pelletizers,Twin-screw compounding line,GTS52/120,Motor Power,55 – 75 kW
+Pelletizers,Twin-screw compounding line,GTS52/120,Capacity,180 – 260 kg/h
+Pelletizers,Twin-screw compounding line,GTS65/150,Extruder,GTE65 / SJ150
+Pelletizers,Twin-screw compounding line,GTS65/150,Screw Diameter,62.4 / 150 mm
+Pelletizers,Twin-screw compounding line,GTS65/150,Screw Speed,600 / 85 rpm
+Pelletizers,Twin-screw compounding line,GTS65/150,Motor Power,90 – 110 kW
+Pelletizers,Twin-screw compounding line,GTS65/150,Capacity,260 – 350 kg/h
+Pelletizers,Twin-screw compounding line,GTS75/180,Extruder,GTE75 / SJ180
+Pelletizers,Twin-screw compounding line,GTS75/180,Screw Diameter,71 / 180 mm
+Pelletizers,Twin-screw compounding line,GTS75/180,Screw Speed,600 / 85 rpm
+Pelletizers,Twin-screw compounding line,GTS75/180,Motor Power,132 – 160 kW
+Pelletizers,Twin-screw compounding line,GTS75/180,Capacity,450 – 550 kg/h
+Pelletizers,Twin-screw compounding line,GTS95/200,Extruder,GTE95 / SJ200
+Pelletizers,Twin-screw compounding line,GTS95/200,Screw Diameter,93 / 200 mm
+Pelletizers,Twin-screw compounding line,GTS95/200,Screw Speed,600 / 85 rpm
+Pelletizers,Twin-screw compounding line,GTS95/200,Motor Power,185 – 200 kW
+Pelletizers,Twin-screw compounding line,GTS95/200,Capacity,650 – 750 kg/h
+Pulverizers,Micronize grinding system,ERM-500-MG,Main Motor,40 kW
+Pulverizers,Micronize grinding system,ERM-500-MG,Rotor Dia.,500 mm
+Pulverizers,Micronize grinding system,ERM-500-MG,Fan Power,4 kW
+Pulverizers,Micronize grinding system,ERM-500-MG,Blades (Fixed+Rotating),12+24
+Pulverizers,Micronize grinding system,ERM-500-MG,Screen Dia.,800 mm
+Pulverizers,Micronize grinding system,ERM-500-MG,Throughput,150–200 kg/h
+Pulverizers,Micronize grinding system,ERM-500-MG,Weight,1500 kg
+Pulverizers,Micronize grinding system,ERM-600-MG,Main Motor,55 kW
+Pulverizers,Micronize grinding system,ERM-600-MG,Rotor Dia.,600 mm
+Pulverizers,Micronize grinding system,ERM-600-MG,Fan Power,5.5 kW
+Pulverizers,Micronize grinding system,ERM-600-MG,Blades (Fixed+Rotating),13+26
+Pulverizers,Micronize grinding system,ERM-600-MG,Screen Dia.,1000 mm
+Pulverizers,Micronize grinding system,ERM-600-MG,Throughput,200–450 kg/h
+Pulverizers,Micronize grinding system,ERM-600-MG,Weight,2000 kg
+Pulverizers,Micronize grinding system,ERM-800-MG,Main Motor,75 kW
+Pulverizers,Micronize grinding system,ERM-800-MG,Rotor Dia.,800 mm
+Pulverizers,Micronize grinding system,ERM-800-MG,Fan Power,11 kW
+Pulverizers,Micronize grinding system,ERM-800-MG,Blades (Fixed+Rotating),15+32
+Pulverizers,Micronize grinding system,ERM-800-MG,Screen Dia.,1200 mm
+Pulverizers,Micronize grinding system,ERM-800-MG,Throughput,500–800 kg/h
+Pulverizers,Micronize grinding system,ERM-800-MG,Weight,2800 kg
+Pulverizers,PVC pulverizer,EGM-500,Main Motor,37 kW
+Pulverizers,PVC pulverizer,EGM-500,Disc Diameter & Speed,"500 mm disc; approx. 3,800 rpm"
+Pulverizers,PVC pulverizer,EGM-500,Max Approved Feed Size,≤ 6–8 mm pre-crushed regrind
+Pulverizers,PVC pulverizer,EGM-500,Cooling Configuration,Internal water-cooled chamber + air cooling
+Pulverizers,PVC pulverizer,EGM-500,Screening & Collection Scope,4 kW blower; 1.1 kW vibrating screen (Ø 800 mm)
+Pulverizers,PVC pulverizer,EGM-600,Main Motor,55 kW
+Pulverizers,PVC pulverizer,EGM-600,Disc Diameter & Speed,"600 mm disc; approx. 3,800 rpm"
+Pulverizers,PVC pulverizer,EGM-600,Max Approved Feed Size,≤ 8–10 mm pre-crushed regrind
+Pulverizers,PVC pulverizer,EGM-600,Cooling Configuration,Internal water-cooled chamber + air cooling
+Pulverizers,PVC pulverizer,EGM-600,Screening & Collection Scope,"5.5 kW blower; 1.1 kW vibrating screen (Ø 1,000 mm)"
+Pulverizers,PVC pulverizer,EGM-800,Main Motor,75 kW
+Pulverizers,PVC pulverizer,EGM-800,Disc Diameter & Speed,"800 mm disc; approx. 3,100 rpm"
+Pulverizers,PVC pulverizer,EGM-800,Max Approved Feed Size,≤ 10–12 mm pre-crushed regrind
+Pulverizers,PVC pulverizer,EGM-800,Cooling Configuration,Internal water-cooled chamber + air cooling
+Pulverizers,PVC pulverizer,EGM-800,Screening & Collection Scope,"11 kW blower; 1.5 kW vibrating screen (Ø 1,200 mm)"
+Separation and water,Disc separator,DXS1800,Screen Deck Length,"5,500 mm"
+Separation and water,Disc separator,DXS1800,Effective Deck Width,"1,800 mm"
+Separation and water,Disc separator,DXS1800,Rotary Disk Diameter,250 mm
+Separation and water,Disc separator,DXS1800,Nominal Screen Cut Size,80 × 80 mm (Adjustable)
+Separation and water,Disc separator,DXS1800,Drive Motor Configuration,Dual 7.5 kW Geared Motors with VFD
+Separation and water,Disc separator,DXS1500,Screen Deck Length,"5,500 mm"
+Separation and water,Disc separator,DXS1500,Effective Deck Width,"1,500 mm"
+Separation and water,Disc separator,DXS1500,Rotary Disk Diameter,215 mm
+Separation and water,Disc separator,DXS1500,Nominal Screen Cut Size,30 × 30 mm (Adjustable)
+Separation and water,Disc separator,DXS1500,Drive Motor Configuration,Dual 5.5 kW Geared Motors with VFD
+Separation and water,Dissolved air flotation unit,ERM-DAF-005,Capacity (m³/h),5
+Separation and water,Dissolved air flotation unit,ERM-DAF-005,Total Power (kW),2.0
+Separation and water,Dissolved air flotation unit,ERM-DAF-005,Dimensions L × W × H (mm),4500 × 1000 × 1960
+Separation and water,Dissolved air flotation unit,ERM-DAF-005,Weight (kg),"1,600"
+Separation and water,Dissolved air flotation unit,ERM-DAF-010,Capacity (m³/h),10
+Separation and water,Dissolved air flotation unit,ERM-DAF-010,Total Power (kW),2.65
+Separation and water,Dissolved air flotation unit,ERM-DAF-010,Dimensions L × W × H (mm),5600 × 1200 × 1960
+Separation and water,Dissolved air flotation unit,ERM-DAF-010,Weight (kg),"2,000"
+Separation and water,Dissolved air flotation unit,ERM-DAF-030,Capacity (m³/h),30
+Separation and water,Dissolved air flotation unit,ERM-DAF-030,Total Power (kW),5.1
+Separation and water,Dissolved air flotation unit,ERM-DAF-030,Dimensions L × W × H (mm),7100 × 2000 × 2050
+Separation and water,Dissolved air flotation unit,ERM-DAF-030,Weight (kg),"3,800"
+Separation and water,Dissolved air flotation unit,ERM-DAF-050,Capacity (m³/h),50
+Separation and water,Dissolved air flotation unit,ERM-DAF-050,Total Power (kW),9.8
+Separation and water,Dissolved air flotation unit,ERM-DAF-050,Dimensions L × W × H (mm),8100 × 2700 × 2050
+Separation and water,Dissolved air flotation unit,ERM-DAF-050,Weight (kg),"5,500"
+Separation and water,Dissolved air flotation unit,ERM-DAF-070,Capacity (m³/h),70
+Separation and water,Dissolved air flotation unit,ERM-DAF-070,Total Power (kW),13.65
+Separation and water,Dissolved air flotation unit,ERM-DAF-070,Dimensions L × W × H (mm),10100 × 3000 × 2050
+Separation and water,Dissolved air flotation unit,ERM-DAF-070,Weight (kg),"6,800"
+Separation and water,Dissolved air flotation unit,ERM-DAF-100,Capacity (m³/h),100
+Separation and water,Dissolved air flotation unit,ERM-DAF-100,Total Power (kW),18.35
+Separation and water,Dissolved air flotation unit,ERM-DAF-100,Dimensions L × W × H (mm),11600 × 3600 × 2050
+Separation and water,Dissolved air flotation unit,ERM-DAF-100,Weight (kg),"9,000"
+Separation and water,Eddy current separator,ERM-ECS 400,Feed Width,400 mm
+Separation and water,Eddy current separator,ERM-ECS 400,Capacity,10 m³/h
+Separation and water,Eddy current separator,ERM-ECS 400,Total Power,5.9 kW
+Separation and water,Eddy current separator,ERM-ECS 400,Weight,895 kg
+Separation and water,Eddy current separator,ERM-ECS 400,Dimensions (L × W × H),4600 × 1223 × 1200 mm
+Separation and water,Eddy current separator,ERM-ECS 600,Feed Width,600 mm
+Separation and water,Eddy current separator,ERM-ECS 600,Capacity,20 m³/h
+Separation and water,Eddy current separator,ERM-ECS 600,Total Power,5.9 kW
+Separation and water,Eddy current separator,ERM-ECS 600,Weight,"1,225 kg"
+Separation and water,Eddy current separator,ERM-ECS 600,Dimensions (L × W × H),4600 × 1623 × 1200 mm
+Separation and water,Eddy current separator,ERM-ECS 800,Feed Width,800 mm
+Separation and water,Eddy current separator,ERM-ECS 800,Capacity,25 m³/h
+Separation and water,Eddy current separator,ERM-ECS 800,Total Power,6.3 kW
+Separation and water,Eddy current separator,ERM-ECS 800,Weight,"1,555 kg"
+Separation and water,Eddy current separator,ERM-ECS 800,Dimensions (L × W × H),4600 × 1823 × 1200 mm
+Separation and water,Eddy current separator,ERM-ECS 1000,Feed Width,1000 mm
+Separation and water,Eddy current separator,ERM-ECS 1000,Capacity,30 m³/h
+Separation and water,Eddy current separator,ERM-ECS 1000,Total Power,7.0 kW
+Separation and water,Eddy current separator,ERM-ECS 1000,Weight,"1,875 kg"
+Separation and water,Eddy current separator,ERM-ECS 1000,Dimensions (L × W × H),4600 × 2023 × 1200 mm
+Separation and water,Eddy current separator,ERM-ECS 1200,Feed Width,1200 mm
+Separation and water,Eddy current separator,ERM-ECS 1200,Capacity,35 m³/h
+Separation and water,Eddy current separator,ERM-ECS 1200,Total Power,8.8 kW
+Separation and water,Eddy current separator,ERM-ECS 1200,Weight,"2,275 kg"
+Separation and water,Eddy current separator,ERM-ECS 1200,Dimensions (L × W × H),4600 × 2223 × 1200 mm
+Separation and water,Eddy current separator,ERM-ECS 1500,Feed Width,1500 mm
+Separation and water,Eddy current separator,ERM-ECS 1500,Capacity,45 m³/h
+Separation and water,Eddy current separator,ERM-ECS 1500,Total Power,10.0 kW
+Separation and water,Eddy current separator,ERM-ECS 1500,Weight,"3,150 kg"
+Separation and water,Eddy current separator,ERM-ECS 1500,Dimensions (L × W × H),4600 × 2523 × 1200 mm
+Separation and water,Lamella clarifier,ERM-LC-10,Capacity (m³/h),10
+Separation and water,Lamella clarifier,ERM-LC-10,Inlet,DN100
+Separation and water,Lamella clarifier,ERM-LC-10,Outlet,DN100
+Separation and water,Lamella clarifier,ERM-LC-10,Sludge,DN80
+Separation and water,Lamella clarifier,ERM-LC-10,Backwash,DN50
+Separation and water,Lamella clarifier,ERM-LC-10,Dimensions L×W×H (mm),3350×1800×3000
+Separation and water,Lamella clarifier,ERM-LC-10,Scraper Power (kW),0.37
+Separation and water,Lamella clarifier,ERM-LC-20,Capacity (m³/h),20
+Separation and water,Lamella clarifier,ERM-LC-20,Inlet,DN100
+Separation and water,Lamella clarifier,ERM-LC-20,Outlet,DN100
+Separation and water,Lamella clarifier,ERM-LC-20,Sludge,DN80
+Separation and water,Lamella clarifier,ERM-LC-20,Backwash,DN50
+Separation and water,Lamella clarifier,ERM-LC-20,Dimensions L×W×H (mm),3500×2000×3000
+Separation and water,Lamella clarifier,ERM-LC-20,Scraper Power (kW),0.37
+Separation and water,Lamella clarifier,ERM-LC-40,Capacity (m³/h),40
+Separation and water,Lamella clarifier,ERM-LC-40,Inlet,DN150
+Separation and water,Lamella clarifier,ERM-LC-40,Outlet,DN150
+Separation and water,Lamella clarifier,ERM-LC-40,Sludge,DN100
+Separation and water,Lamella clarifier,ERM-LC-40,Backwash,DN50
+Separation and water,Lamella clarifier,ERM-LC-40,Dimensions L×W×H (mm),4000×2800×3000
+Separation and water,Lamella clarifier,ERM-LC-40,Scraper Power (kW),0.37
+Separation and water,Lamella clarifier,ERM-LC-60,Capacity (m³/h),60
+Separation and water,Lamella clarifier,ERM-LC-60,Inlet,DN200
+Separation and water,Lamella clarifier,ERM-LC-60,Outlet,DN200
+Separation and water,Lamella clarifier,ERM-LC-60,Sludge,DN100
+Separation and water,Lamella clarifier,ERM-LC-60,Backwash,DN50
+Separation and water,Lamella clarifier,ERM-LC-60,Dimensions L×W×H (mm),5000×2800×3000
+Separation and water,Lamella clarifier,ERM-LC-60,Scraper Power (kW),0.37
+Separation and water,Lamella clarifier,ERM-LC-100,Capacity (m³/h),100
+Separation and water,Lamella clarifier,ERM-LC-100,Inlet,DN250
+Separation and water,Lamella clarifier,ERM-LC-100,Outlet,DN250
+Separation and water,Lamella clarifier,ERM-LC-100,Sludge,DN100
+Separation and water,Lamella clarifier,ERM-LC-100,Backwash,DN50
+Separation and water,Lamella clarifier,ERM-LC-100,Dimensions L×W×H (mm),7050×3000×3000
+Separation and water,Lamella clarifier,ERM-LC-100,Scraper Power (kW),0.37×2
+Shredders,Double-shaft shredder,ERMDS800,Motor Power,22 x 2 kW
+Shredders,Double-shaft shredder,ERMDS800,Spindle Diameter,460 mm
+Shredders,Double-shaft shredder,ERMDS800,Blade Thickness,25-100 mm
+Shredders,Double-shaft shredder,ERMDS800,Speed,20 rpm
+Shredders,Double-shaft shredder,ERMDS800,Shredding Chamber,800 x 980 mm
+Shredders,Double-shaft shredder,ERMDS800,Reference Capacity,800-1200 kg/h
+Shredders,Double-shaft shredder,ERMDS800,Weight,6500 kg
+Shredders,Double-shaft shredder,ERMDS1000,Motor Power,30 x 2 kW
+Shredders,Double-shaft shredder,ERMDS1000,Spindle Diameter,460 mm
+Shredders,Double-shaft shredder,ERMDS1000,Blade Thickness,25-100 mm
+Shredders,Double-shaft shredder,ERMDS1000,Speed,20 rpm
+Shredders,Double-shaft shredder,ERMDS1000,Shredding Chamber,1000 x 980 mm
+Shredders,Double-shaft shredder,ERMDS1000,Reference Capacity,1000-1500 kg/h
+Shredders,Double-shaft shredder,ERMDS1000,Weight,7500 kg
+Shredders,Double-shaft shredder,ERMDS1200,Motor Power,45 x 2 kW
+Shredders,Double-shaft shredder,ERMDS1200,Spindle Diameter,520 mm
+Shredders,Double-shaft shredder,ERMDS1200,Blade Thickness,25-100 mm
+Shredders,Double-shaft shredder,ERMDS1200,Speed,18 rpm
+Shredders,Double-shaft shredder,ERMDS1200,Shredding Chamber,1200 x 1250 mm
+Shredders,Double-shaft shredder,ERMDS1200,Reference Capacity,1200-2000 kg/h
+Shredders,Double-shaft shredder,ERMDS1200,Weight,9200 kg
+Shredders,Double-shaft shredder,ERMDS1400,Motor Power,55 x 2 kW
+Shredders,Double-shaft shredder,ERMDS1400,Spindle Diameter,520 mm
+Shredders,Double-shaft shredder,ERMDS1400,Blade Thickness,25-100 mm
+Shredders,Double-shaft shredder,ERMDS1400,Speed,18 rpm
+Shredders,Double-shaft shredder,ERMDS1400,Shredding Chamber,1400 x 1250 mm
+Shredders,Double-shaft shredder,ERMDS1400,Reference Capacity,2000-3000 kg/h
+Shredders,Double-shaft shredder,ERMDS1400,Weight,11800 kg
+Shredders,Double-shaft shredder,ERMDS2000,Motor Power,75 x 2 kW
+Shredders,Double-shaft shredder,ERMDS2000,Spindle Diameter,520 mm
+Shredders,Double-shaft shredder,ERMDS2000,Blade Thickness,25-100 mm
+Shredders,Double-shaft shredder,ERMDS2000,Speed,18 rpm
+Shredders,Double-shaft shredder,ERMDS2000,Shredding Chamber,2000 x 1250 mm
+Shredders,Double-shaft shredder,ERMDS2000,Reference Capacity,2500-4000 kg/h
+Shredders,Double-shaft shredder,ERMDS2000,Weight,14700 kg
+Shredders,Drawer single-shaft shredder,ERM-600-SH,Main Motor Power,30 kW
+Shredders,Drawer single-shaft shredder,ERM-600-SH,Hydraulic Motor Power,4 kW
+Shredders,Drawer single-shaft shredder,ERM-600-SH,Rotor Diameter,400 mm
+Shredders,Drawer single-shaft shredder,ERM-600-SH,Rotating Speed,85 rpm
+Shredders,Drawer single-shaft shredder,ERM-600-SH,Approx. Capacity,400-600 kg/h
+Shredders,Drawer single-shaft shredder,ERM-800-SH,Main Motor Power,45 kW
+Shredders,Drawer single-shaft shredder,ERM-800-SH,Hydraulic Motor Power,4 kW
+Shredders,Drawer single-shaft shredder,ERM-800-SH,Rotor Diameter,400 mm
+Shredders,Drawer single-shaft shredder,ERM-800-SH,Rotating Speed,85 rpm
+Shredders,Drawer single-shaft shredder,ERM-800-SH,Approx. Capacity,600-800 kg/h
+Shredders,Drawer single-shaft shredder,ERM-1000-SH,Main Motor Power,37 kW x 2
+Shredders,Drawer single-shaft shredder,ERM-1000-SH,Hydraulic Motor Power,5.5 kW
+Shredders,Drawer single-shaft shredder,ERM-1000-SH,Rotor Diameter,450 mm
+Shredders,Drawer single-shaft shredder,ERM-1000-SH,Rotating Speed,80 rpm
+Shredders,Drawer single-shaft shredder,ERM-1000-SH,Approx. Capacity,800-1200 kg/h
+Shredders,Drawer single-shaft shredder,ERM-1200-SH,Main Motor Power,45 kW x 2
+Shredders,Drawer single-shaft shredder,ERM-1200-SH,Hydraulic Motor Power,5.5 kW
+Shredders,Drawer single-shaft shredder,ERM-1200-SH,Rotor Diameter,550 mm
+Shredders,Drawer single-shaft shredder,ERM-1200-SH,Rotating Speed,70 rpm
+Shredders,Drawer single-shaft shredder,ERM-1200-SH,Approx. Capacity,1500-2000 kg/h
+Shredders,HDPE pipe shredder,RTM-W600,Shaft Diameter,350 x 2 mm
+Shredders,HDPE pipe shredder,RTM-W600,Capacity,800 kg/h
+Shredders,HDPE pipe shredder,RTM-W600,Main Power,30 + 37 kW
+Shredders,HDPE pipe shredder,RTM-W600,Chamber Size,6200 x 670 mm
+Shredders,HDPE pipe shredder,RTM-W600,Overall Dimensions,12500 x 2500 x 1800 mm
+Shredders,HDPE pipe shredder,RTM-W800,Shaft Diameter,450 x 2 mm
+Shredders,HDPE pipe shredder,RTM-W800,Capacity,1000 kg/h
+Shredders,HDPE pipe shredder,RTM-W800,Main Power,37 + 45 kW
+Shredders,HDPE pipe shredder,RTM-W800,Chamber Size,6200 x 870 mm
+Shredders,HDPE pipe shredder,RTM-W800,Overall Dimensions,12800 x 2900 x 2000 mm
+Shredders,HDPE pipe shredder,RTM-W1000,Shaft Diameter,550 x 2 mm
+Shredders,HDPE pipe shredder,RTM-W1000,Capacity,1200 kg/h
+Shredders,HDPE pipe shredder,RTM-W1000,Main Power,45 + 55 kW
+Shredders,HDPE pipe shredder,RTM-W1000,Chamber Size,6200 x 1100 mm
+Shredders,HDPE pipe shredder,RTM-W1000,Overall Dimensions,13100 x 3260 x 2150 mm
+Shredders,HDPE pipe shredder,RTM-W1200,Shaft Diameter,650 x 2 mm
+Shredders,HDPE pipe shredder,RTM-W1200,Capacity,1500 kg/h
+Shredders,HDPE pipe shredder,RTM-W1200,Main Power,55 + 75 kW
+Shredders,HDPE pipe shredder,RTM-W1200,Chamber Size,6200 x 1300 mm
+Shredders,HDPE pipe shredder,RTM-W1200,Overall Dimensions,13100 x 3460 x 2300 mm
+Shredders,Heavy-duty metal shredder,ERM-2455,Shaft Dia.,275 mm
+Shredders,Heavy-duty metal shredder,ERM-2455,Moving Knives,24
+Shredders,Heavy-duty metal shredder,ERM-2455,Fixed Knives,1
+Shredders,Heavy-duty metal shredder,ERM-2455,Capacity,~400 kg/h
+Shredders,Heavy-duty metal shredder,ERM-2455,Power,22 kW
+Shredders,Heavy-duty metal shredder,ERM-2455,Chamber,780 x 550 mm
+Shredders,Heavy-duty metal shredder,ERM-2455,Weight,3600 kg
+Shredders,Heavy-duty metal shredder,ERM-2455,Dimensions,3250 x 1500 x 2350 mm
+Shredders,Heavy-duty metal shredder,RTM-3063,Shaft Dia.,275 mm
+Shredders,Heavy-duty metal shredder,RTM-3063,Moving Knives,30
+Shredders,Heavy-duty metal shredder,RTM-3063,Fixed Knives,1
+Shredders,Heavy-duty metal shredder,RTM-3063,Capacity,~500 kg/h
+Shredders,Heavy-duty metal shredder,RTM-3063,Power,30 kW
+Shredders,Heavy-duty metal shredder,RTM-3063,Chamber,780 x 670 mm
+Shredders,Heavy-duty metal shredder,RTM-3063,Weight,4000 kg
+Shredders,Heavy-duty metal shredder,RTM-3063,Dimensions,3250 x 1750 x 2350 mm
+Shredders,Heavy-duty metal shredder,RTM-3980,Shaft Dia.,275 mm
+Shredders,Heavy-duty metal shredder,RTM-3980,Moving Knives,39
+Shredders,Heavy-duty metal shredder,RTM-3980,Fixed Knives,1
+Shredders,Heavy-duty metal shredder,RTM-3980,Capacity,~700 kg/h
+Shredders,Heavy-duty metal shredder,RTM-3980,Power,37 kW
+Shredders,Heavy-duty metal shredder,RTM-3980,Chamber,1000 x 870 mm
+Shredders,Heavy-duty metal shredder,RTM-3980,Weight,6000 kg
+Shredders,Heavy-duty metal shredder,RTM-3980,Dimensions,4150 x 1900 x 2450 mm
+Shredders,Heavy-duty metal shredder,RTM-48100,Shaft Dia.,315 mm
+Shredders,Heavy-duty metal shredder,RTM-48100,Moving Knives,48
+Shredders,Heavy-duty metal shredder,RTM-48100,Fixed Knives,1
+Shredders,Heavy-duty metal shredder,RTM-48100,Capacity,~900 kg/h
+Shredders,Heavy-duty metal shredder,RTM-48100,Power,45 kW
+Shredders,Heavy-duty metal shredder,RTM-48100,Chamber,1200 x 1060 mm
+Shredders,Heavy-duty metal shredder,RTM-48100,Weight,8000 kg
+Shredders,Heavy-duty metal shredder,RTM-48100,Dimensions,4700 x 2550 x 2650 mm
+Shredders,Heavy-duty metal shredder,RTM-57120,Shaft Dia.,315 mm
+Shredders,Heavy-duty metal shredder,RTM-57120,Moving Knives,57
+Shredders,Heavy-duty metal shredder,RTM-57120,Fixed Knives,2
+Shredders,Heavy-duty metal shredder,RTM-57120,Capacity,~1200 kg/h
+Shredders,Heavy-duty metal shredder,RTM-57120,Power,55 kW
+Shredders,Heavy-duty metal shredder,RTM-57120,Chamber,1400 x 1260 mm
+Shredders,Heavy-duty metal shredder,RTM-57120,Weight,9500 kg
+Shredders,Heavy-duty metal shredder,RTM-57120,Dimensions,5350 x 2850 x 2760 mm
+Shredders,Heavy-duty metal shredder,RTM-75160,Shaft Dia.,350 mm
+Shredders,Heavy-duty metal shredder,RTM-75160,Moving Knives,75
+Shredders,Heavy-duty metal shredder,RTM-75160,Fixed Knives,2
+Shredders,Heavy-duty metal shredder,RTM-75160,Capacity,~1300 kg/h
+Shredders,Heavy-duty metal shredder,RTM-75160,Power,75 kW
+Shredders,Heavy-duty metal shredder,RTM-75160,Chamber,1800 x 1650 mm
+Shredders,Heavy-duty metal shredder,RTM-75160,Weight,12000 kg
+Shredders,Heavy-duty metal shredder,RTM-75160,Dimensions,5900 x 3050 x 2960 mm
+Shredders,PE/PP film shredder,L2455,Shaft Diameter,300 mm
+Shredders,PE/PP film shredder,L2455,Moving Knives,24
+Shredders,PE/PP film shredder,L2455,Fixed Knives,2
+Shredders,PE/PP film shredder,L2455,Max Capacity,400 kg/h
+Shredders,PE/PP film shredder,L2455,Motor Power,22 kW
+Shredders,PE/PP film shredder,L2455,Feed Opening,800 x 1300 mm
+Shredders,PE/PP film shredder,L2455,Machine Weight,3600 kg
+Shredders,PE/PP film shredder,L2455,Dimensions,3250 x 1500 x 2350 mm
+Shredders,PE/PP film shredder,L3063,Shaft Diameter,300 mm
+Shredders,PE/PP film shredder,L3063,Moving Knives,30
+Shredders,PE/PP film shredder,L3063,Fixed Knives,2
+Shredders,PE/PP film shredder,L3063,Max Capacity,550 kg/h
+Shredders,PE/PP film shredder,L3063,Motor Power,30 kW
+Shredders,PE/PP film shredder,L3063,Feed Opening,900 x 1300 mm
+Shredders,PE/PP film shredder,L3063,Machine Weight,4000 kg
+Shredders,PE/PP film shredder,L3063,Dimensions,3250 x 1750 x 2350 mm
+Shredders,PE/PP film shredder,L3980,Shaft Diameter,350 mm
+Shredders,PE/PP film shredder,L3980,Moving Knives,39
+Shredders,PE/PP film shredder,L3980,Fixed Knives,2
+Shredders,PE/PP film shredder,L3980,Max Capacity,750 kg/h
+Shredders,PE/PP film shredder,L3980,Motor Power,45 kW
+Shredders,PE/PP film shredder,L3980,Feed Opening,1100 x 1500 mm
+Shredders,PE/PP film shredder,L3980,Machine Weight,6000 kg
+Shredders,PE/PP film shredder,L3980,Dimensions,4150 x 1900 x 2450 mm
+Shredders,PE/PP film shredder,L36100,Shaft Diameter,400 mm
+Shredders,PE/PP film shredder,L36100,Moving Knives,36
+Shredders,PE/PP film shredder,L36100,Fixed Knives,2
+Shredders,PE/PP film shredder,L36100,Max Capacity,1200 kg/h
+Shredders,PE/PP film shredder,L36100,Motor Power,55 kW
+Shredders,PE/PP film shredder,L36100,Feed Opening,1300 x 1800 mm
+Shredders,PE/PP film shredder,L36100,Machine Weight,8000 kg
+Shredders,PE/PP film shredder,L36100,Dimensions,4700 x 2550 x 2650 mm
+Shredders,PE/PP film shredder,L42120,Shaft Diameter,400 mm
+Shredders,PE/PP film shredder,L42120,Moving Knives,42
+Shredders,PE/PP film shredder,L42120,Fixed Knives,2
+Shredders,PE/PP film shredder,L42120,Max Capacity,1500 kg/h
+Shredders,PE/PP film shredder,L42120,Motor Power,75 kW
+Shredders,PE/PP film shredder,L42120,Feed Opening,1500 x 1900 mm
+Shredders,PE/PP film shredder,L42120,Machine Weight,9500 kg
+Shredders,PE/PP film shredder,L42120,Dimensions,5350 x 2850 x 2760 mm
+Shredders,Rigid plastic shredder,ERM-800-SHD,Number of Rotary Blades,30 pcs
+Shredders,Rigid plastic shredder,ERM-1000-SHD,Number of Rotary Blades,39 pcs
+Shredders,Rigid plastic shredder,ERM-1200-SHD,Number of Rotary Blades,48 pcs
+Shredders,Rigid plastic shredder,ERM-1500-SHD,Number of Rotary Blades,57 pcs
+Shredders,Rigid plastic shredder,ERM-800-SHD,Motor Power,30 kW
+Shredders,Rigid plastic shredder,ERM-1000-SHD,Motor Power,37 kW
+Shredders,Rigid plastic shredder,ERM-1200-SHD,Motor Power,55 kW
+Shredders,Rigid plastic shredder,ERM-1500-SHD,Motor Power,75 kW
+Shredders,Rigid plastic shredder,ERM-800-SHD,Rotor Diameter,275 mm
+Shredders,Rigid plastic shredder,ERM-1000-SHD,Rotor Diameter,315 mm
+Shredders,Rigid plastic shredder,ERM-1200-SHD,Rotor Diameter,375 mm
+Shredders,Rigid plastic shredder,ERM-1500-SHD,Rotor Diameter,400 mm
+Shredders,Rigid plastic shredder,ERM-800-SHD,Approx. Output,450 kg/h
+Shredders,Rigid plastic shredder,ERM-1000-SHD,Approx. Output,800 kg/h
+Shredders,Rigid plastic shredder,ERM-1200-SHD,Approx. Output,1200 kg/h
+Shredders,Rigid plastic shredder,ERM-1500-SHD,Approx. Output,1500 kg/h
+Shredders,Rigid plastic shredder,ERM-800-SHD,Rotating Speed,82 rpm
+Shredders,Rigid plastic shredder,ERM-1000-SHD,Rotating Speed,82 rpm
+Shredders,Rigid plastic shredder,ERM-1200-SHD,Rotating Speed,82 rpm
+Shredders,Rigid plastic shredder,ERM-1500-SHD,Rotating Speed,82 rpm
+Shredders,Rigid plastic shredder,ERM-800-SHD,Knife Material,SKD11
+Shredders,Rigid plastic shredder,ERM-1000-SHD,Knife Material,SKD11
+Shredders,Rigid plastic shredder,ERM-1200-SHD,Knife Material,SKD11
+Shredders,Rigid plastic shredder,ERM-1500-SHD,Knife Material,SKD11
+Shredders,Single-shaft shredder,ERMSS-G600,Main Motor Power,30 kW
+Shredders,Single-shaft shredder,ERMSS-G600,Hydraulic Motor,4 kW
+Shredders,Single-shaft shredder,ERMSS-G600,Blade Material,SKD11 / D2
+Shredders,Single-shaft shredder,ERMSS-G600,Rotor Diameter,400 mm
+Shredders,Single-shaft shredder,ERMSS-G600,Rotor Speed,85 rpm
+Shredders,Single-shaft shredder,ERMSS-G600,Capacity,400 – 600 kg/h
+Shredders,Single-shaft shredder,ERMSS-G800,Main Motor Power,45 kW
+Shredders,Single-shaft shredder,ERMSS-G800,Hydraulic Motor,4 kW
+Shredders,Single-shaft shredder,ERMSS-G800,Blade Material,SKD11 / D2
+Shredders,Single-shaft shredder,ERMSS-G800,Rotor Diameter,400 mm
+Shredders,Single-shaft shredder,ERMSS-G800,Rotor Speed,85 rpm
+Shredders,Single-shaft shredder,ERMSS-G800,Capacity,600 – 800 kg/h
+Shredders,Single-shaft shredder,ERMSS-G1000,Main Motor Power,2 x 37 kW
+Shredders,Single-shaft shredder,ERMSS-G1000,Hydraulic Motor,5.5 kW
+Shredders,Single-shaft shredder,ERMSS-G1000,Blade Material,SKD11 / D2
+Shredders,Single-shaft shredder,ERMSS-G1000,Rotor Diameter,450 mm
+Shredders,Single-shaft shredder,ERMSS-G1000,Rotor Speed,80 rpm
+Shredders,Single-shaft shredder,ERMSS-G1000,Capacity,800 – 1200 kg/h
+Shredders,Single-shaft shredder,ERMSS-G1200,Main Motor Power,2 x 45 kW
+Shredders,Single-shaft shredder,ERMSS-G1200,Hydraulic Motor,5.5 kW
+Shredders,Single-shaft shredder,ERMSS-G1200,Blade Material,SKD11 / D2
+Shredders,Single-shaft shredder,ERMSS-G1200,Rotor Diameter,500 mm
+Shredders,Single-shaft shredder,ERMSS-G1200,Rotor Speed,70 rpm
+Shredders,Single-shaft shredder,ERMSS-G1200,Capacity,1500 – 2000 kg/h
+Shredders,Textile shredder,EMR-TS600,Effective Rotor Working Width (mm),600
+Shredders,Textile shredder,EMR-TS800,Effective Rotor Working Width (mm),800
+Shredders,Textile shredder,EMR-TS1000,Effective Rotor Working Width (mm),"1,000"
+Shredders,Textile shredder,EMR-TS1200,Effective Rotor Working Width (mm),"1,200"
+Shredders,Textile shredder,EMR-TS1400,Effective Rotor Working Width (mm),"1,400"
+Shredders,Textile shredder,EMR-TS600,Main Motor Power (kW),20
+Shredders,Textile shredder,EMR-TS800,Main Motor Power (kW),37
+Shredders,Textile shredder,EMR-TS1000,Main Motor Power (kW),55
+Shredders,Textile shredder,EMR-TS1200,Main Motor Power (kW),75
+Shredders,Textile shredder,EMR-TS1400,Main Motor Power (kW),Up to 160
+Shredders,Textile shredder,EMR-TS600,Effective Knife Diameter,300–420 mm (series reference range; configuration-dependent)
+Shredders,Textile shredder,EMR-TS800,Effective Knife Diameter,300–420 mm (series reference range; configuration-dependent)
+Shredders,Textile shredder,EMR-TS1000,Effective Knife Diameter,300–420 mm (series reference range; configuration-dependent)
+Shredders,Textile shredder,EMR-TS1200,Effective Knife Diameter,300–420 mm (series reference range; configuration-dependent)
+Shredders,Textile shredder,EMR-TS1400,Effective Knife Diameter,300–420 mm (series reference range; configuration-dependent)
+Shredders,Textile shredder,EMR-TS600,Reference Throughput,"300–1,500 kg/h across configurations; material, screen, and feeding dependent"
+Shredders,Textile shredder,EMR-TS800,Reference Throughput,"300–1,500 kg/h across configurations; material, screen, and feeding dependent"
+Shredders,Textile shredder,EMR-TS1000,Reference Throughput,"300–1,500 kg/h across configurations; material, screen, and feeding dependent"
+Shredders,Textile shredder,EMR-TS1200,Reference Throughput,"300–1,500 kg/h across configurations; material, screen, and feeding dependent"
+Shredders,Textile shredder,EMR-TS1400,Reference Throughput,"300–1,500 kg/h across configurations; material, screen, and feeding dependent"
+Shredders,Textile shredder,EMR-TS600,Blade Material Options,"SKD11 or H13, selected for the feedstock and wear conditions"
+Shredders,Textile shredder,EMR-TS800,Blade Material Options,"SKD11 or H13, selected for the feedstock and wear conditions"
+Shredders,Textile shredder,EMR-TS1000,Blade Material Options,"SKD11 or H13, selected for the feedstock and wear conditions"
+Shredders,Textile shredder,EMR-TS1200,Blade Material Options,"SKD11 or H13, selected for the feedstock and wear conditions"
+Shredders,Textile shredder,EMR-TS1400,Blade Material Options,"SKD11 or H13, selected for the feedstock and wear conditions"
+Shredders,Waste wood shredder,ERM-600,Shaft Diameter,320 x 45 mm
+Shredders,Waste wood shredder,ERM-600,Moving Knives,12
+Shredders,Waste wood shredder,ERM-600,Max Capacity,800 kg/h
+Shredders,Waste wood shredder,ERM-600,Motor Power,18.5 x 2 kW
+Shredders,Waste wood shredder,ERM-600,Chamber Size,600 x 780 mm
+Shredders,Waste wood shredder,ERM-800,Shaft Diameter,320 x 45 mm
+Shredders,Waste wood shredder,ERM-800,Moving Knives,16
+Shredders,Waste wood shredder,ERM-800,Max Capacity,1000 kg/h
+Shredders,Waste wood shredder,ERM-800,Motor Power,22 x 2 kW
+Shredders,Waste wood shredder,ERM-800,Chamber Size,800 x 780 mm
+Shredders,Waste wood shredder,ERM-1000,Shaft Diameter,400 x 50 mm
+Shredders,Waste wood shredder,ERM-1000,Moving Knives,20
+Shredders,Waste wood shredder,ERM-1000,Max Capacity,2000 kg/h
+Shredders,Waste wood shredder,ERM-1000,Motor Power,45 x 2 kW
+Shredders,Waste wood shredder,ERM-1000,Chamber Size,1000 x 880 mm
+Shredders,Waste wood shredder,ERM-1200,Shaft Diameter,400 x 50 mm
+Shredders,Waste wood shredder,ERM-1200,Moving Knives,24
+Shredders,Waste wood shredder,ERM-1200,Max Capacity,3000 kg/h
+Shredders,Waste wood shredder,ERM-1200,Motor Power,55 x 2 kW
+Shredders,Waste wood shredder,ERM-1200,Chamber Size,1200 x 880 mm
+Tire recycling,Tire debeading machine,Model 900,Capacity,20-40 pcs/h
+Tire recycling,Tire debeading machine,Model 1200,Capacity,20-40 pcs/h
+Tire recycling,Tire debeading machine,Model 900,Handling Tire Diameter,≤ Phi900 mm
+Tire recycling,Tire debeading machine,Model 1200,Handling Tire Diameter,≤ Phi1200 mm
+Tire recycling,Tire debeading machine,Model 900,Motor Power,5.5 kW
+Tire recycling,Tire debeading machine,Model 1200,Motor Power,11 kW
+Tire recycling,Tire debeading machine,Model 900,Working Pressure,10 MPa
+Tire recycling,Tire debeading machine,Model 1200,Working Pressure,15 MPa
+Tire recycling,Tire debeading machine,Model 900,Cylinder Distance,900 mm
+Tire recycling,Tire debeading machine,Model 1200,Cylinder Distance,1300 mm
+Tire recycling,Tire debeading machine,Model 900,Machine Weight,1 tonne
+Tire recycling,Tire debeading machine,Model 1200,Machine Weight,1.4 tonne
+Tire recycling,Tire recycling line,TRM-S,Capacity (t/h),0.5 – 1.0
+Tire recycling,Tire recycling line,TRM-S,Input Size,≤ 1200 mm
+Tire recycling,Tire recycling line,TRM-S,Output Size,10-30 mm / 30-120 mesh
+Tire recycling,Tire recycling line,TRM-S,Power (Line),180-220 kW
+Tire recycling,Tire recycling line,TRM-S,Footprint,22×12×6 m
+Tire recycling,Tire recycling line,TRM-M,Capacity (t/h),1.0 – 2.0
+Tire recycling,Tire recycling line,TRM-M,Input Size,≤ 1200 mm
+Tire recycling,Tire recycling line,TRM-M,Output Size,10-30 mm / 30-120 mesh
+Tire recycling,Tire recycling line,TRM-M,Power (Line),260-320 kW
+Tire recycling,Tire recycling line,TRM-M,Footprint,28×14×7 m
+Tire recycling,Tire recycling line,TRM-L,Capacity (t/h),2.0 – 4.0
+Tire recycling,Tire recycling line,TRM-L,Input Size,≤ 1600 mm
+Tire recycling,Tire recycling line,TRM-L,Output Size,10-30 mm / 30-120 mesh
+Tire recycling,Tire recycling line,TRM-L,Power (Line),420-520 kW
+Tire recycling,Tire recycling line,TRM-L,Footprint,36×18×8 m

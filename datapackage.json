@@ -1,0 +1,729 @@
+{
+  "profile": "tabular-data-package",
+  "name": "plastic-recycling-machines",
+  "title": "Plastic recycling machine specifications",
+  "description": "Specifications for 186 plastic recycling machine models and utility figures for three washing lines, published by the manufacturer, Energycle.",
+  "homepage": "https://github.com/Energycle/Energycle",
+  "licenses": [
+    {
+      "name": "MIT",
+      "path": "LICENSE",
+      "title": "MIT License"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Energycle",
+      "role": "publisher"
+    }
+  ],
+  "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "machines",
+      "path": "data/machines.csv",
+      "description": "One row per model with numeric columns, derived from machine_specs_as_published.csv by scripts/build_machines.py. An empty cell means the page has no figure that fits the column; the text table may have one in another unit. The overall size of RTM-1500LF11042 is left out because the page contradicts itself. Model names repeat between products, so join on product and model.",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Machine category.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "product",
+            "type": "string",
+            "description": "Product name.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "model",
+            "type": "string",
+            "description": "Model name.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "throughput_min_kg_h",
+            "type": "number",
+            "description": "Lower end of the published throughput range. Empty when the page gives a single figure.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "throughput_max_kg_h",
+            "type": "number",
+            "description": "Upper end of the published throughput range, or the single published figure.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "throughput_scope",
+            "type": "string",
+            "description": "\"model\" if the figure is for this model, \"series\" if the page gives one range for the whole series.",
+            "constraints": {
+              "enum": [
+                "model",
+                "series"
+              ]
+            }
+          },
+          {
+            "name": "flow_m3_h",
+            "type": "number",
+            "description": "Volume capacity, for machines rated in m³/h: water for clarifiers and flotation units, bulk material for eddy current separators.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "main_drive_min_kw",
+            "type": "number",
+            "description": "Lower end of the main drive power. Equal to the maximum when the page gives a single figure.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "main_drive_max_kw",
+            "type": "number",
+            "description": "Upper end of the main drive power. Two main motors are added together, and a choice such as 18.5 / 22 kW is given as a range. For pelletizers this is the extruder motor, or the one motor figure on the page. For chillers it is the compressor. Compactors, crushers, fans, heaters and hydraulics are not included.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "compactor_kw",
+            "type": "number",
+            "description": "Cutter-compactor motor, where the page lists one separately.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "heating_kw",
+            "type": "number",
+            "description": "Electric heating power, where the page lists it.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "total_power_min_kw",
+            "type": "number",
+            "description": "Lower end of the total installed power.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "total_power_max_kw",
+            "type": "number",
+            "description": "Upper end of the total installed power.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "weight_kg",
+            "type": "number",
+            "description": "Machine weight.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "length_mm",
+            "type": "number",
+            "description": "Length, first figure of the published dimensions.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "width_mm",
+            "type": "number",
+            "description": "Width, second figure.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "height_mm",
+            "type": "number",
+            "description": "Height, third figure.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ],
+        "primaryKey": [
+          "product",
+          "model"
+        ],
+        "foreignKeys": [
+          {
+            "fields": "product",
+            "reference": {
+              "resource": "sources",
+              "fields": "product"
+            }
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "machine_specs_as_published",
+      "path": "data/machine_specs_as_published.csv",
+      "description": "The model specification table of each product page as text, in the wording of the page. One row per model and parameter. Warranty and CE rows, empty cells, placeholders such as Contact for specs, and the overall size of RTM-1500LF11042 are left out.",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Machine category.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "product",
+            "type": "string",
+            "description": "Product name.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "model",
+            "type": "string",
+            "description": "Model name.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "parameter",
+            "type": "string",
+            "description": "Parameter name on the page.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "value",
+            "type": "string",
+            "description": "Value on the page, with its unit where the page gives one there.",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "primaryKey": [
+          "product",
+          "model",
+          "parameter"
+        ],
+        "foreignKeys": [
+          {
+            "fields": "product",
+            "reference": {
+              "resource": "sources",
+              "fields": "product"
+            }
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "washing_lines",
+      "path": "data/washing_lines.csv",
+      "description": "Utilities and staff for complete washing lines, by capacity.",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "line",
+            "type": "string",
+            "description": "Washing line. Joins to product in sources.csv.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "capacity_kg_h",
+            "type": "number",
+            "description": "Line capacity.",
+            "constraints": {
+              "minimum": 0,
+              "required": true
+            }
+          },
+          {
+            "name": "installed_power_kw",
+            "type": "number",
+            "description": "Installed electrical power.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "floor_area_m2",
+            "type": "number",
+            "description": "Floor area.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "staff",
+            "type": "number",
+            "description": "Operators. The page for the woven bag line states this per shift; the others do not say.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "water_m3_h",
+            "type": "number",
+            "description": "Water use.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "compressed_air_min_mpa",
+            "type": "number",
+            "description": "Compressed air pressure, lower end.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "compressed_air_max_mpa",
+            "type": "number",
+            "description": "Compressed air pressure, upper end.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "steam_kg_h",
+            "type": "number",
+            "description": "Steam use.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "steam_pressure_min_mpa",
+            "type": "number",
+            "description": "Steam pressure, lower end. The rigid plastic line lists a pressure without a steam use.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "steam_pressure_max_mpa",
+            "type": "number",
+            "description": "Steam pressure, upper end.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ],
+        "primaryKey": [
+          "line",
+          "capacity_kg_h"
+        ],
+        "foreignKeys": [
+          {
+            "fields": "line",
+            "reference": {
+              "resource": "sources",
+              "fields": "product"
+            }
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "calculator_defaults",
+      "path": "data/calculator_defaults.csv",
+      "description": "Default inputs of the calculator, with the usual range where there is one. These are estimates and example prices, not measurements or quotes.",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "material",
+            "type": "string",
+            "description": "Feedstock: pet, hdpe (also rigid PP), film (PE and PP) or eps.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "product",
+            "type": "string",
+            "description": "What the line makes.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "throughput_kg_h",
+            "type": "number",
+            "description": "Feedstock per running hour.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "shifts",
+            "type": "number",
+            "description": "Shifts per day.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "hours_per_shift",
+            "type": "number",
+            "description": "Hours per shift.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "days_per_month",
+            "type": "number",
+            "description": "Working days per month.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "uptime_pct",
+            "type": "number",
+            "description": "Share of shift time the line runs.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "impurity_pct",
+            "type": "number",
+            "description": "Dirt, moisture and other non-plastic in the feedstock.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "impurity_min_pct",
+            "type": "number",
+            "description": "Dirt, moisture and other non-plastic in the feedstock, low end of the usual range.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "impurity_max_pct",
+            "type": "number",
+            "description": "Dirt, moisture and other non-plastic in the feedstock, high end of the usual range.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "process_loss_pct",
+            "type": "number",
+            "description": "Plastic lost in the process.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "process_loss_min_pct",
+            "type": "number",
+            "description": "Plastic lost in the process, low end of the usual range.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "process_loss_max_pct",
+            "type": "number",
+            "description": "Plastic lost in the process, high end of the usual range.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "energy_kwh_t",
+            "type": "number",
+            "description": "Electricity per tonne of feedstock.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "energy_min_kwh_t",
+            "type": "number",
+            "description": "Electricity per tonne of feedstock, low end of the usual range.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "energy_max_kwh_t",
+            "type": "number",
+            "description": "Electricity per tonne of feedstock, high end of the usual range.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "other_cost_usd_t",
+            "type": "number",
+            "description": "Water, chemicals, wear parts and maintenance per tonne of feedstock.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "other_cost_min_usd_t",
+            "type": "number",
+            "description": "Water, chemicals, wear parts and maintenance per tonne of feedstock, low end of the usual range.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "other_cost_max_usd_t",
+            "type": "number",
+            "description": "Water, chemicals, wear parts and maintenance per tonne of feedstock, high end of the usual range.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "workers_per_shift",
+            "type": "number",
+            "description": "Workers per shift.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "electricity_usd_kwh",
+            "type": "number",
+            "description": "Example electricity price.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "wage_usd_month",
+            "type": "number",
+            "description": "Example monthly cost per worker.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {"name": "feed_price_usd_t", "type": "number", "description": "Example feedstock price per tonne. Can be negative."},
+          {
+            "name": "product_price_usd_t",
+            "type": "number",
+            "description": "Example selling price per tonne.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ],
+        "primaryKey": [
+          "material",
+          "product"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "calculator_equipment",
+      "path": "data/calculator_equipment.csv",
+      "description": "Equipment sizes and price ranges used by the calculator.",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "material",
+            "type": "string",
+            "description": "Feedstock, as in calculator_defaults.csv.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "product",
+            "type": "string",
+            "description": "What the line makes.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "max_throughput_kg_h",
+            "type": "number",
+            "description": "Largest throughput this size is used for.",
+            "constraints": {
+              "minimum": 0,
+              "required": true
+            }
+          },
+          {
+            "name": "equipment",
+            "type": "string",
+            "description": "Line size, or the model name for EPS machines.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "budget_low_usd",
+            "type": "number",
+            "description": "Low end of the price range, FOB China, machines only.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "budget_high_usd",
+            "type": "number",
+            "description": "High end of the price range. EPS machines share one range for the whole series.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "budget_open_ended",
+            "type": "string",
+            "description": "\"yes\" if the high end can be exceeded, so only the low end of the payback is given.",
+            "constraints": {
+              "enum": [
+                "yes",
+                "no"
+              ]
+            }
+          },
+          {
+            "name": "above_max",
+            "type": "string",
+            "description": "What happens above the largest size: add_units or custom_quote.",
+            "constraints": {
+              "enum": [
+                "add_units",
+                "custom_quote"
+              ]
+            }
+          }
+        ],
+        "primaryKey": [
+          "material",
+          "product",
+          "max_throughput_kg_h"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "material",
+              "product"
+            ],
+            "reference": {
+              "resource": "calculator_defaults",
+              "fields": [
+                "material",
+                "product"
+              ]
+            }
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "sources",
+      "path": "data/sources.csv",
+      "description": "The product page behind each product in the data.",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Machine category.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "product",
+            "type": "string",
+            "description": "Product name.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "url",
+            "type": "string",
+            "description": "Page address.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "retrieved",
+            "type": "date",
+            "description": "Date the page was read.",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "primaryKey": [
+          "product"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}
