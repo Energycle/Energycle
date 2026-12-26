@@ -7,7 +7,7 @@ Specifications for 186 plastic recycling machines as CSV files, from shredders a
 | File | Rows | Contents |
 | :--- | ---: | :--- |
 | [`machines.csv`](data/machines.csv) | 186 | One row per model with throughput, power, weight and size as numbers |
-| [`machine_specs_as_published.csv`](data/machine_specs_as_published.csv) | 1,078 | The model table of each product page as text, in the page's own wording |
+| [`machine_specs_as_published.csv`](data/machine_specs_as_published.csv) | 1,068 | The model table of each product page as text, in the page's own wording |
 | [`washing_lines.csv`](data/washing_lines.csv) | 12 | Power, floor area, staff, water, air and steam for three complete washing lines |
 | [`calculator_defaults.csv`](data/calculator_defaults.csv) | 10 | Default inputs of the profit calculator, with their usual ranges |
 | [`calculator_equipment.csv`](data/calculator_equipment.csv) | 30 | Equipment sizes and price ranges used by the calculator |
@@ -59,7 +59,7 @@ Product                    Model         Throughput kg/h  Drive kW  Weight kg
 Double-shaft shredder      ERMDS800      800-1200         44        6500
 Double-shaft shredder      ERMDS1000     1000-1500        60        7500
 Heavy-duty metal shredder  RTM-57120     1200             55        9500
-PE/PP film shredder        L36100        1200             55        8000
+PE/PP film shredder        L36100        1200             55        -
 Rigid plastic shredder     ERM-1200-SHD  1200             55        -
 Waste wood shredder        ERM-800       1000             44        -
 

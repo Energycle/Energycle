@@ -158,11 +158,11 @@ Shredders,Heavy-duty metal shredder,RTM-3980,,700,model,,37,37,,,,,6000,4150,190
 Shredders,Heavy-duty metal shredder,RTM-48100,,900,model,,45,45,,,,,8000,4700,2550,2650
 Shredders,Heavy-duty metal shredder,RTM-57120,,1200,model,,55,55,,,,,9500,5350,2850,2760
 Shredders,Heavy-duty metal shredder,RTM-75160,,1300,model,,75,75,,,,,12000,5900,3050,2960
-Shredders,PE/PP film shredder,L2455,,400,model,,22,22,,,,,3600,3250,1500,2350
-Shredders,PE/PP film shredder,L3063,,550,model,,30,30,,,,,4000,3250,1750,2350
-Shredders,PE/PP film shredder,L3980,,750,model,,45,45,,,,,6000,4150,1900,2450
-Shredders,PE/PP film shredder,L36100,,1200,model,,55,55,,,,,8000,4700,2550,2650
-Shredders,PE/PP film shredder,L42120,,1500,model,,75,75,,,,,9500,5350,2850,2760
+Shredders,PE/PP film shredder,L2455,,400,model,,22,22,,,,,,,,
+Shredders,PE/PP film shredder,L3063,,550,model,,30,30,,,,,,,,
+Shredders,PE/PP film shredder,L3980,,750,model,,45,45,,,,,,,,
+Shredders,PE/PP film shredder,L36100,,1200,model,,55,55,,,,,,,,
+Shredders,PE/PP film shredder,L42120,,1500,model,,75,75,,,,,,,,
 Shredders,Rigid plastic shredder,ERM-800-SHD,,450,model,,30,30,,,,,,,,
 Shredders,Rigid plastic shredder,ERM-1000-SHD,,800,model,,37,37,,,,,,,,
 Shredders,Rigid plastic shredder,ERM-1200-SHD,,1200,model,,55,55,,,,,,,,
