@@ -1005,31 +1005,31 @@ Shredders,Single-shaft shredder,ERMSS-G1200,Blade Material,SKD11 / D2
 Shredders,Single-shaft shredder,ERMSS-G1200,Rotor Diameter,500 mm
 Shredders,Single-shaft shredder,ERMSS-G1200,Rotor Speed,70 rpm
 Shredders,Single-shaft shredder,ERMSS-G1200,Capacity,1500 – 2000 kg/h
-Shredders,Textile shredder,EMR-TS600,Effective Rotor Working Width (mm),600
-Shredders,Textile shredder,EMR-TS800,Effective Rotor Working Width (mm),800
-Shredders,Textile shredder,EMR-TS1000,Effective Rotor Working Width (mm),"1,000"
-Shredders,Textile shredder,EMR-TS1200,Effective Rotor Working Width (mm),"1,200"
-Shredders,Textile shredder,EMR-TS1400,Effective Rotor Working Width (mm),"1,400"
-Shredders,Textile shredder,EMR-TS600,Main Motor Power (kW),20
-Shredders,Textile shredder,EMR-TS800,Main Motor Power (kW),37
-Shredders,Textile shredder,EMR-TS1000,Main Motor Power (kW),55
-Shredders,Textile shredder,EMR-TS1200,Main Motor Power (kW),75
-Shredders,Textile shredder,EMR-TS1400,Main Motor Power (kW),Up to 160
-Shredders,Textile shredder,EMR-TS600,Effective Knife Diameter,300–420 mm (series reference range; configuration-dependent)
-Shredders,Textile shredder,EMR-TS800,Effective Knife Diameter,300–420 mm (series reference range; configuration-dependent)
-Shredders,Textile shredder,EMR-TS1000,Effective Knife Diameter,300–420 mm (series reference range; configuration-dependent)
-Shredders,Textile shredder,EMR-TS1200,Effective Knife Diameter,300–420 mm (series reference range; configuration-dependent)
-Shredders,Textile shredder,EMR-TS1400,Effective Knife Diameter,300–420 mm (series reference range; configuration-dependent)
-Shredders,Textile shredder,EMR-TS600,Reference Throughput,"300–1,500 kg/h across configurations; material, screen, and feeding dependent"
-Shredders,Textile shredder,EMR-TS800,Reference Throughput,"300–1,500 kg/h across configurations; material, screen, and feeding dependent"
-Shredders,Textile shredder,EMR-TS1000,Reference Throughput,"300–1,500 kg/h across configurations; material, screen, and feeding dependent"
-Shredders,Textile shredder,EMR-TS1200,Reference Throughput,"300–1,500 kg/h across configurations; material, screen, and feeding dependent"
-Shredders,Textile shredder,EMR-TS1400,Reference Throughput,"300–1,500 kg/h across configurations; material, screen, and feeding dependent"
-Shredders,Textile shredder,EMR-TS600,Blade Material Options,"SKD11 or H13, selected for the feedstock and wear conditions"
-Shredders,Textile shredder,EMR-TS800,Blade Material Options,"SKD11 or H13, selected for the feedstock and wear conditions"
-Shredders,Textile shredder,EMR-TS1000,Blade Material Options,"SKD11 or H13, selected for the feedstock and wear conditions"
-Shredders,Textile shredder,EMR-TS1200,Blade Material Options,"SKD11 or H13, selected for the feedstock and wear conditions"
-Shredders,Textile shredder,EMR-TS1400,Blade Material Options,"SKD11 or H13, selected for the feedstock and wear conditions"
+Shredders,Textile shredder,ERM-TS600,Effective Rotor Working Width (mm),600
+Shredders,Textile shredder,ERM-TS800,Effective Rotor Working Width (mm),800
+Shredders,Textile shredder,ERM-TS1000,Effective Rotor Working Width (mm),"1,000"
+Shredders,Textile shredder,ERM-TS1200,Effective Rotor Working Width (mm),"1,200"
+Shredders,Textile shredder,ERM-TS1400,Effective Rotor Working Width (mm),"1,400"
+Shredders,Textile shredder,ERM-TS600,Main Motor Power (kW),20
+Shredders,Textile shredder,ERM-TS800,Main Motor Power (kW),37
+Shredders,Textile shredder,ERM-TS1000,Main Motor Power (kW),55
+Shredders,Textile shredder,ERM-TS1200,Main Motor Power (kW),75
+Shredders,Textile shredder,ERM-TS1400,Main Motor Power (kW),Up to 160
+Shredders,Textile shredder,ERM-TS600,Effective Knife Diameter,300–420 mm (series reference range; configuration-dependent)
+Shredders,Textile shredder,ERM-TS800,Effective Knife Diameter,300–420 mm (series reference range; configuration-dependent)
+Shredders,Textile shredder,ERM-TS1000,Effective Knife Diameter,300–420 mm (series reference range; configuration-dependent)
+Shredders,Textile shredder,ERM-TS1200,Effective Knife Diameter,300–420 mm (series reference range; configuration-dependent)
+Shredders,Textile shredder,ERM-TS1400,Effective Knife Diameter,300–420 mm (series reference range; configuration-dependent)
+Shredders,Textile shredder,ERM-TS600,Reference Throughput,"300–1,500 kg/h across configurations; material, screen, and feeding dependent"
+Shredders,Textile shredder,ERM-TS800,Reference Throughput,"300–1,500 kg/h across configurations; material, screen, and feeding dependent"
+Shredders,Textile shredder,ERM-TS1000,Reference Throughput,"300–1,500 kg/h across configurations; material, screen, and feeding dependent"
+Shredders,Textile shredder,ERM-TS1200,Reference Throughput,"300–1,500 kg/h across configurations; material, screen, and feeding dependent"
+Shredders,Textile shredder,ERM-TS1400,Reference Throughput,"300–1,500 kg/h across configurations; material, screen, and feeding dependent"
+Shredders,Textile shredder,ERM-TS600,Blade Material Options,"SKD11 or H13, selected for the feedstock and wear conditions"
+Shredders,Textile shredder,ERM-TS800,Blade Material Options,"SKD11 or H13, selected for the feedstock and wear conditions"
+Shredders,Textile shredder,ERM-TS1000,Blade Material Options,"SKD11 or H13, selected for the feedstock and wear conditions"
+Shredders,Textile shredder,ERM-TS1200,Blade Material Options,"SKD11 or H13, selected for the feedstock and wear conditions"
+Shredders,Textile shredder,ERM-TS1400,Blade Material Options,"SKD11 or H13, selected for the feedstock and wear conditions"
 Shredders,Waste wood shredder,ERM-600,Shaft Diameter,320 x 45 mm
 Shredders,Waste wood shredder,ERM-600,Moving Knives,12
 Shredders,Waste wood shredder,ERM-600,Max Capacity,800 kg/h
